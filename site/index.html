@@ -3,141 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Laws N' Lookups — Global AI Policy Lookup, Comparator &amp; Compliance-by-Design</title>
+  <title>Laws N' Lookups — Global AI Policy Reference &amp; Compliance-by-Design</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand">
-        <span class="brand-badge">AI Governance</span>
-        <div>
-          <h1>Laws N' Lookups</h1>
-          <p class="subtitle">Global AI Policy Lookup, 6-Country Comparator &amp; Compliance-by-Design Matrix (US · EU · South Korea · China · India · Singapore)</p>
-        </div>
+  <!-- Sticky Editorial Header -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="#comparator" id="brandHomeLink" class="brand-link" aria-label="Laws N' Lookups Home">
+        <img src="assets/logo-dark.png" alt="Laws N' Lookups" class="brand-logo logo-for-dark" />
+        <img src="assets/logo-light.png" alt="Laws N' Lookups" class="brand-logo logo-for-light" />
+      </a>
+
+      <div class="search-shell">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="8.75" cy="8.75" r="5.75" stroke="currentColor" stroke-width="1.6" />
+          <path d="M13 13L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <input
+          id="globalSearchInput"
+          type="search"
+          placeholder="Search statutes, citations, watermarking, erasure, controls..."
+          autocomplete="off"
+          aria-label="Search statutes, citations, and controls"
+        />
+        <kbd class="search-kbd" id="searchKbdHint">Ctrl K</kbd>
       </div>
-      <div class="topbar-actions">
-        <span id="syncTimestampBadge" class="sync-pill">Syncing feed...</span>
-        <button id="themeToggleBtn" class="btn-secondary" type="button" aria-label="Toggle color theme">Light / Dark</button>
+
+      <div class="header-meta">
+        <span id="syncStatusText" class="sync-status" title="Automated GitHub Actions Weekly Official Feed Sync">Synced weekly</span>
+        <a
+          href="https://github.com/RiturajSingh2004/laws-n-lookups"
+          target="_blank"
+          rel="noopener"
+          class="repo-link"
+          aria-label="View source repository on GitHub"
+        >
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>RiturajSingh2004/laws-n-lookups</span>
+        </a>
+        <button id="themeToggleBtn" class="theme-btn" type="button" aria-label="Switch color theme" title="Toggle light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="10" cy="10" r="3.6" />
+            <path d="M10 2.2v1.9M10 15.9v1.9M2.2 10h1.9M15.9 10h1.9M4.48 4.48l1.35 1.35M14.17 14.17l1.35 1.35M15.52 4.48l-1.35 1.35M5.83 14.17l-1.35 1.35" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M16.4 12.2A6.8 6.8 0 0 1 7.8 3.6a6.9 6.9 0 1 0 8.6 8.6Z" stroke-linejoin="round"/>
+          </svg>
+        </button>
       </div>
     </div>
+
+    <nav class="subnav" aria-label="Primary sections">
+      <button type="button" class="subnav-link active" data-view="comparator">Comparative Lookup</button>
+      <button type="button" class="subnav-link" data-view="crosswalk">Control Crosswalk</button>
+      <button type="button" class="subnav-link" data-view="scope">Scope &amp; Readiness</button>
+      <button type="button" class="subnav-link" data-view="radar">Regulatory Radar</button>
+    </nav>
   </header>
 
-  <main class="container">
-    <!-- KPI Strip -->
-    <section id="kpiStrip" class="kpi-grid" aria-label="Compliance summary metrics"></section>
+  <!-- 3-Column Editorial Reference Workspace -->
+  <div class="workspace" id="workspaceRoot">
+    <!-- Left Navigation & Facet Rail -->
+    <aside class="left-rail" id="leftRail" aria-label="Filters and index"></aside>
 
-    <!-- Navigation Tabs -->
-    <nav class="tabs" role="tablist">
-      <button class="tab active" data-tab="comparator" role="tab">1. 6-Country Policy Comparator</button>
-      <button class="tab" data-tab="crosswalk" role="tab">2. Code-to-Law Crosswalk (16 Controls)</button>
-      <button class="tab" data-tab="calculator" role="tab">3. High-Water-Mark Readiness Calculator</button>
-      <button class="tab" data-tab="radar" role="tab">4. Weekly Auto-Updated Regulatory Radar</button>
-    </nav>
+    <!-- Main Editorial Content Canvas -->
+    <main class="main-canvas" id="mainCanvas"></main>
 
-    <!-- TAB 1: Side-by-Side Policy Comparator -->
-    <section id="tab-comparator" class="tab-panel active">
-      <div class="controls-bar">
-        <div class="filter-group">
-          <label class="group-label">Select Jurisdictions to Compare:</label>
-          <div id="regionPills" class="pill-row"></div>
-        </div>
-        <div class="search-row">
-          <input id="comparatorSearch" type="search" placeholder="Search laws, articles, penalties, watermarking, erasure, agentic, local rep..." />
-          <select id="dimensionSelect" aria-label="Filter regulatory dimension">
-            <option value="ALL">All 12 Regulatory Dimensions</option>
-          </select>
-        </div>
-      </div>
+    <!-- Right Contextual "On this view" & Quick Actions Rail -->
+    <aside class="right-rail" id="rightRail" aria-label="On this page"></aside>
+  </div>
 
-      <div id="countryOverviewCards" class="country-cards-grid"></div>
-      <div class="table-wrap">
-        <table id="comparisonTable" class="matrix-table">
-          <thead id="comparisonHead"></thead>
-          <tbody id="comparisonBody"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- TAB 2: Control-to-Law Crosswalk -->
-    <section id="tab-crosswalk" class="tab-panel">
-      <div class="controls-bar">
-        <div class="search-row">
-          <input id="controlSearch" type="search" placeholder="Filter by Control ID (e.g. CTL-PRIV-03), Python file, GDPR Art. 17, DPDP, ISO 42001, NIST, OWASP..." />
-          <select id="frameworkFilter" aria-label="Highlight framework">
-            <option value="ALL">Show All Mapped Jurisdictions &amp; Standards</option>
-            <option value="EU">European Union (EU AI Act + GDPR)</option>
-            <option value="US">United States (NIST + CA SB 942 + CO)</option>
-            <option value="IN">India (DPDP Act + CERT-In + IndiaAI)</option>
-            <option value="SG">Singapore (IMDA GenAI/Agentic + PDPA)</option>
-            <option value="KR">South Korea (AI Basic Act + PIPA)</option>
-            <option value="CN">China (CAC Labeling GB 45438 + PIPL)</option>
-            <option value="NIST_AI_RMF">NIST AI RMF 1.0 &amp; AI 600-1</option>
-            <option value="ISO_42001">ISO/IEC 42001:2023</option>
-            <option value="OWASP_AGENTIC">OWASP Agentic Top 10</option>
-          </select>
-        </div>
-      </div>
-      <div id="controlsGrid" class="controls-list"></div>
-    </section>
-
-    <!-- TAB 3: High-Water-Mark Calculator -->
-    <section id="tab-calculator" class="tab-panel">
-      <div class="calc-layout">
-        <div class="card">
-          <h2>Configure Target AI System Deployment</h2>
-          <p class="muted">Select every market where your AI outputs are used or residents' data is processed. Laws N' Lookups resolves the strictest statutory union ("High-Water Mark").</p>
-          <div class="form-field">
-            <label class="group-label">Target Markets:</label>
-            <div id="calcRegionCheckboxes" class="pill-row"></div>
-          </div>
-          <div class="form-field">
-            <label for="calcArchetype" class="group-label">AI System Archetype:</label>
-            <select id="calcArchetype">
-              <option value="agentic_rag">Autonomous / Tool-Using Agentic RAG System</option>
-              <option value="genai_assistant">Public-Facing Generative AI Assistant / Media Generator</option>
-              <option value="high_risk_admt">High-Risk / Consequential Decision ADMT (Hiring, Credit, Healthcare)</option>
-            </select>
-          </div>
-          <div class="form-field checkbox-inline">
-            <input type="checkbox" id="calcHasPII" checked />
-            <label for="calcHasPII">Processes Personal Data / User Prompts Containing PII</label>
-          </div>
-          <div class="btn-row">
-            <button id="downloadYamlBtn" class="btn-primary" type="button">Download `jurisdiction_profile.yaml`</button>
-            <button id="downloadOpaBtn" class="btn-secondary" type="button">Download `opa_input.json`</button>
-          </div>
-        </div>
-
-        <div id="calcResultCard" class="card"></div>
-      </div>
-    </section>
-
-    <!-- TAB 4: Weekly Auto-Updated Regulatory Radar -->
-    <section id="tab-radar" class="tab-panel">
-      <div class="radar-header card">
-        <div>
-          <h2>Weekly Automated Official Feed Monitor (`GitHub Actions` Free Cron)</h2>
-          <p class="muted">Refreshed automatically every Monday (`0 6 * * 1` UTC) from US Federal Register JSON API, EU AI Office RSS, India PIB/MeitY, Singapore IMDA, South Korea MSIT, and China CAC/OECD.AI feeds with deterministic SHA-256 content diffing.</p>
-        </div>
-        <div id="sourceHealthList" class="source-health-grid"></div>
-      </div>
-      <div class="radar-columns">
-        <div>
-          <h3 class="section-heading">Verified Regulatory Notices &amp; Milestones</h3>
-          <div id="feedItemsList" class="feed-list"></div>
-        </div>
-        <div>
-          <h3 class="section-heading">Automated Sync Changelog</h3>
-          <div id="changelogList" class="feed-list"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p><strong>Informational Engineering Disclaimer:</strong> <code>Laws N' Lookups</code> maps regulatory requirements to verifiable software controls (`OSCAL`, `SARIF`, `OCSF`, `OPA Rego`) for AI governance engineering. It does not constitute formal legal counsel. Licensed under Apache 2.0.</p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <strong>Laws N' Lookups</strong> &mdash; Open-source global AI regulatory lookup &amp; compliance-by-design reference architecture (`OSCAL` &middot; `SARIF 2.1.0` &middot; `OCSF` &middot; `OPA Rego`).
+        Statutory summaries are maintained for engineering governance and do not constitute legal counsel. Apache-2.0 License.
+      </p>
     </div>
   </footer>
 
