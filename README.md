@@ -1,6 +1,20 @@
-# Laws N' Lookups
+<p align="center">
+  <a href="https://riturajsingh2004.github.io/laws-n-lookups/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="site/assets/logo-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="site/assets/logo-light.png" />
+      <img alt="Laws N' Lookups" src="site/assets/logo-dark.png" width="460" />
+    </picture>
+  </a>
+</p>
 
-![Python](https://img.shields.io/badge/python-3.11+-blue.svg) ![uv](https://img.shields.io/badge/package%20manager-uv-DE5FE9.svg) ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg) ![Tests](https://img.shields.io/badge/pytest-111%20passed-16A34A) ![Standards](https://img.shields.io/badge/Standards-NIST%20AI%20RMF%20%7C%20ISO%2042001%20%7C%20OSCAL%20%7C%20SARIF%20%7C%20OCSF-0284C7) ![Regions](https://img.shields.io/badge/Jurisdictions-US%20%7C%20EU%20%7C%20KR%20%7C%20CN%20%7C%20IN%20%7C%20SG-7C3AED)
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.11+-181715?style=flat-square&labelColor=0C0C0B" alt="Python" />
+  <img src="https://img.shields.io/badge/package%20manager-uv-E06C43?style=flat-square&labelColor=0C0C0B" alt="uv" />
+  <img src="https://img.shields.io/badge/license-Apache%202.0-5DA87E?style=flat-square&labelColor=0C0C0B" alt="License" />
+  <img src="https://img.shields.io/badge/pytest-111%20passed-5DA87E?style=flat-square&labelColor=0C0C0B" alt="Tests" />
+  <img src="https://img.shields.io/badge/jurisdictions-US%20%7C%20EU%20%7C%20KR%20%7C%20CN%20%7C%20IN%20%7C%20SG-E06C43?style=flat-square&labelColor=0C0C0B" alt="Regions" />
+</p>
 
 **Global AI Policy Lookup, 6-Country Comparator & Compliance-by-Design Control Plane (`OSCAL` · `SARIF` · `OCSF` · `OPA Rego`)**
 
