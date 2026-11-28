@@ -1,0 +1,117 @@
+{
+  "code": "KR",
+  "name": "South Korea",
+  "flag": "KR",
+  "legal_philosophy": "Comprehensive horizontal AI Basic Act (effective Jan 2026) pairing R&D promotion with High-Impact & Generative AI duties and strict PIPA data rights.",
+  "enforcement_status": "In Force",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "Ministry of Science and ICT (MSIT)",
+    "National Artificial Intelligence Committee",
+    "Personal Information Protection Commission (PIPC)"
+  ],
+  "official_sources": [
+    {
+      "title": "Ministry of Science and ICT (MSIT) — Basic Act on the Development of AI and Establishment of Trust",
+      "url": "https://www.msit.go.kr/eng/index.do"
+    },
+    {
+      "title": "Personal Information Protection Commission (PIPC) — PIPA & Automated Decisions",
+      "url": "https://www.pipc.go.kr/eng/"
+    },
+    {
+      "title": "Korea Legislation Research Institute — Statutes of the Republic of Korea",
+      "url": "https://elaw.klri.re.kr"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2024-03-15", "event": "PIPA Art. 37-2 automated decision refusal & explanation rights effective" },
+    { "date": "2024-12-26", "event": "National Assembly passed the AI Basic Act" },
+    { "date": "2025-01-21", "event": "AI Basic Act promulgated with 1-year Presidential Decree preparation" },
+    { "date": "2026-01-22", "event": "South Korea AI Basic Act officially entered into force nationwide" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": true,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 365,
+    "pii_retention_max_days": 90,
+    "incident_report_hours": 72,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": true
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "Basic Act on the Development of AI and Establishment of Trust ('AI Basic Act', effective Jan 22, 2026) and Personal Information Protection Act (PIPA).",
+      "citation": "AI Basic Act (Act No. 20676); PIPA",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-01"]
+    },
+    "legal_force": {
+      "summary": "Comprehensive binding national statute—second major jurisdiction globally after the EU to put a horizontal AI Act into active legal force.",
+      "citation": "AI Basic Act Art. 1–4, Art. 40–43",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "Regulates 'High-Impact AI' (healthcare, energy, drinking water, nuclear, biometrics, transport, lending, public decisions, hiring/education) plus compute-threshold high-performance AI.",
+      "citation": "AI Basic Act Art. 2(4), Art. 31–35",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+    },
+    "foundation_genai": {
+      "summary": "Generative AI providers must give prior notice that products/services operate on generative AI, label synthetic outputs, and High-Performance AI (>compute threshold) requires lifecycle risk mitigation.",
+      "citation": "AI Basic Act Art. 31, Art. 32",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02", "CTL-SEC-01"]
+    },
+    "agentic_ai": {
+      "summary": "High-Impact autonomous systems must maintain risk management plans, human oversight/override mechanisms, and documented safety verification records.",
+      "citation": "AI Basic Act Art. 34; PIPA Art. 37-2",
+      "status": "In Force",
+      "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02", "CTL-HUM-01"]
+    },
+    "privacy_consent_data": {
+      "summary": "PIPA enforces granular opt-in consent, strict cross-border transfer notices, and PIPC guidelines governing publicly available vs. personal training data.",
+      "citation": "PIPA Art. 15, Art. 28-8",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "PIPA Art. 21 mandates prompt, irreversible destruction of personal information upon retention expiry or purpose fulfillment, segregated from active systems.",
+      "citation": "PIPA Art. 21, Art. 36",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "AI Basic Act Art. 31 mandates advance user notification for Generative/High-Impact AI and clear human-perceptible or machine-readable labeling of realistic synthetic outputs.",
+      "citation": "AI Basic Act Art. 31(1)–(3)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "High-Impact AI operators must establish human management/supervision measures (AI Basic Act Art. 34) and PIPA Art. 37-2 grants data subjects the right to refuse or demand human explanation of automated decisions.",
+      "citation": "AI Basic Act Art. 34(1); PIPA Art. 37-2",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-01"]
+    },
+    "logging_and_incidents": {
+      "summary": "High-Impact & high-compute AI providers must retain documentation verifying risk management & safety measures and report serious risk incidents; PIPA mandates 72-hour data breach notification.",
+      "citation": "AI Basic Act Art. 32, 34; PIPA Art. 34",
+      "status": "In Force",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "Applies to acts outside Korea affecting the Korean market or users; foreign AI providers meeting revenue/user thresholds MUST designate a Domestic Representative in South Korea.",
+      "citation": "AI Basic Act Art. 4, Art. 36",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-02"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "MSIT corrective orders + administrative fines up to KRW 30M under AI Basic Act (with initial guidance grace emphasis), plus PIPA fines up to 3% of total global/relevant revenue for data violations.",
+      "citation": "AI Basic Act Art. 40, 43; PIPA Art. 64-2",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-PRIV-01"]
+    }
+  }
+}

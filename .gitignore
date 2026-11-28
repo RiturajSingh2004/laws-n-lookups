@@ -1,0 +1,21 @@
+# Never commit secrets, cloud account emails, or GCP project IDs
+.env
+.env.*
+!.env.example
+
+# Python & uv virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Runtime state, encrypted ledgers, audit logs & temporary databases
+logs/
+*.db
+*.sqlite
+*.sqlite3

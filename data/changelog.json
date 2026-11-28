@@ -1,0 +1,42 @@
+{
+  "updated_utc": "2026-11-28T19:14:18.294839+00:00",
+  "runs": [
+    {
+      "run_utc": "2026-11-28T18:54:53.320268+00:00",
+      "mode": "live",
+      "new_items_count": 18,
+      "new_entry_ids": [
+        "REG-EU-CDC41B4A2CE5D2BD",
+        "REG-US-F294E799EC20F47C",
+        "REG-KR-A6FD087B52B9702A",
+        "REG-SG-3157155C5BBFC85A",
+        "REG-IN-98B9A5A4A25872D1",
+        "REG-CN-A26098946DAF63FE",
+        "REG-US-C9F7ED37D87B2CEA",
+        "REG-US-17294266BFE9E1A6",
+        "REG-US-1881512C4C535E6C",
+        "REG-US-1DD4D7384760CEAD",
+        "REG-US-7369BD4CF12DAD60",
+        "REG-US-302E77E2FAC02D0A",
+        "REG-US-A1AA1DD929A0226A",
+        "REG-US-4CAB97C283069500",
+        "REG-EU-57907A24FEA3C4A4",
+        "REG-EU-7DEAE867CB6CD55B",
+        "REG-EU-D6210FF597EC1A14",
+        "REG-EU-BF0AEE6E89CE87D3"
+      ],
+      "new_titles": [
+        "[EU] EU AI Act Article 50 Transparency Obligations & GPAI Enforcement Milestone Active",
+        "[US] California AI Transparency Act (SB 942) Operative & Colorado SB 26-189 ADMT Enacted",
+        "[KR] South Korea AI Basic Act Enters into Force Nationwide",
+        "[SG] IMDA Releases Model AI Governance Framework for Agentic AI",
+        "[IN] India DPDP Rules Staggered Enforcement & IndiaAI Governance Guidelines Active",
+        "[CN] China GB 45438-2025 Dual AIGC Labeling & Amended Cybersecurity Law AI Provisions in Force",
+        "[US] Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
+        "[US] American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
+        "[US] Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
+        "[US] Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act"
+      ]
+    }
+  ]
+}

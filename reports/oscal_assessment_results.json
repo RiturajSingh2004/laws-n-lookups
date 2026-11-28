@@ -1,0 +1,132 @@
+{
+  "assessment-results": {
+    "uuid": "601ec532-4908-5fdb-a3bb-1934701fde2e",
+    "metadata": {
+      "title": "Laws N' Lookups Automated Multi-Jurisdiction Compliance Assessment",
+      "last-modified": "2026-11-28T19:13:59.789751+00:00",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2"
+    },
+    "results": [
+      {
+        "uuid": "0a4d5834-dd71-46cc-bc8e-168c17038417",
+        "title": "Live Runtime & Shift-Left Control Verification",
+        "start": "2026-11-28T19:13:59.789751+00:00",
+        "findings": [
+          {
+            "control-id": "CTL-GOV-01",
+            "status": "PASS",
+            "description": "Prohibited Art.5 blocked; policy_bundle_sha256=e78bef23f3d609ce...",
+            "code-trace": "compliance/policy_gate.py",
+            "test-trace": "tests/test_compliance_suite.py::test_high_water_mark_jurisdiction_union"
+          },
+          {
+            "control-id": "CTL-PRIV-01",
+            "status": "PASS",
+            "description": "Unconsented PII denied (['missing_explicit_purpose_consent']); consent CNS-01ABD64780F9052D allowed.",
+            "code-trace": "compliance/privacy_ledger.py",
+            "test-trace": "tests/test_compliance_suite.py::test_consent_and_purpose_limitation_gate"
+          },
+          {
+            "control-id": "CTL-PRIV-02",
+            "status": "PASS",
+            "description": "Email & phone PII scrubbed prior to LLM call and persistence.",
+            "code-trace": "compliance/policy_gate.py",
+            "test-trace": "tests/test_compliance_suite.py::test_pii_redaction_and_data_minimization"
+          },
+          {
+            "control-id": "CTL-PRIV-03",
+            "status": "PASS",
+            "description": "AES-256-GCM DEK destroyed (receipt=5438a09379b9bbdf...); Merkle log remained intact.",
+            "code-trace": "compliance/crypto_shredder.py",
+            "test-trace": "tests/test_compliance_suite.py::test_crypto_shredding_preserves_merkle_audit"
+          },
+          {
+            "control-id": "CTL-RET-01",
+            "status": "PASS",
+            "description": "Strictest union enforced: PII max=60d (IN/CN), Audit floor=365d (KR).",
+            "code-trace": "compliance/retention.py",
+            "test-trace": "tests/test_compliance_suite.py::test_retention_ttl_purge_and_audit_floor"
+          },
+          {
+            "control-id": "CTL-LOG-01",
+            "status": "PASS",
+            "description": "4 hash-chained events verified; Merkle root=a15e4dd51586805d...; 4 OCSF records exported.",
+            "code-trace": "compliance/merkle_audit.py",
+            "test-trace": "tests/test_compliance_suite.py::test_merkle_flight_recorder_inclusion_and_tamper"
+          },
+          {
+            "control-id": "CTL-LOG-02",
+            "status": "PASS",
+            "description": "Strictest breach notification window resolved to 6h (India CERT-In) across 6 jurisdictions.",
+            "code-trace": "compliance/gateway_app.py",
+            "test-trace": "tests/test_compliance_suite.py::test_incident_sla_compute_smallest_window"
+          },
+          {
+            "control-id": "CTL-TRANS-01",
+            "status": "PASS",
+            "description": "Manifest AI generation disclosure banner mutated onto outbound response.",
+            "code-trace": "compliance/provenance.py",
+            "test-trace": "tests/test_compliance_suite.py::test_manifest_and_latent_provenance_verification"
+          },
+          {
+            "control-id": "CTL-TRANS-02",
+            "status": "PASS",
+            "description": "HMAC-SHA256 latent AIGC envelope verified (`trace_id=AIGC-3221CB84923EB446`).",
+            "code-trace": "compliance/provenance.py",
+            "test-trace": "tests/test_compliance_suite.py::test_manifest_and_latent_provenance_verification"
+          },
+          {
+            "control-id": "CTL-AGT-01",
+            "status": "PASS",
+            "description": "Signed `agent_id` token with tool allowlist verified before execution.",
+            "code-trace": "compliance/agent_identity.py",
+            "test-trace": "tests/test_compliance_suite.py::test_agent_identity_signature_and_kill_switch"
+          },
+          {
+            "control-id": "CTL-AGT-02",
+            "status": "PASS",
+            "description": "Kill-switch halted execution immediately and high-risk action verified HITL token.",
+            "code-trace": "compliance/gateway_app.py",
+            "test-trace": "tests/test_compliance_suite.py::test_agent_identity_signature_and_kill_switch"
+          },
+          {
+            "control-id": "CTL-SEC-01",
+            "status": "PASS",
+            "description": "Shift-left SARIF scan passed 8/8 checks.",
+            "code-trace": "scanner/manifest_scanner.py",
+            "test-trace": "tests/test_compliance_suite.py::test_shift_left_manifest_scanner_and_sarif"
+          },
+          {
+            "control-id": "CTL-DOC-01",
+            "status": "PASS",
+            "description": "Automated System Card, EU Annex IV, CSV & NIST OSCAL v1.1.2 generated.",
+            "code-trace": "evidence/report_builder.py",
+            "test-trace": "tests/test_compliance_suite.py::test_evidence_dossier_oscal_ocsf_generation"
+          },
+          {
+            "control-id": "CTL-DOC-02",
+            "status": "PASS",
+            "description": "Automated FRIA + DPDP/GDPR DPIA + SG Agentic Impact Assessment generated.",
+            "code-trace": "evidence/report_builder.py",
+            "test-trace": "tests/test_compliance_suite.py::test_evidence_dossier_oscal_ocsf_generation"
+          },
+          {
+            "control-id": "CTL-HUM-01",
+            "status": "PASS",
+            "description": "Human contestability ticket `APL-6848156306C9` logged with 6h SLA.",
+            "code-trace": "compliance/gateway_app.py",
+            "test-trace": "tests/test_compliance_suite.py::test_human_contestability_and_appeal_ticket"
+          },
+          {
+            "control-id": "CTL-HUM-02",
+            "status": "WAIVED_SANDBOX_ATTESTATION_PENDING",
+            "description": "Active sandbox waiver `WVR-2026-001` (expires 2027-06-30); requires legal entity DPO/Local Rep designation before commercial launch.",
+            "code-trace": "policies/system_card.yaml",
+            "test-trace": "tests/test_compliance_suite.py::test_readiness_score_separates_human_attestation"
+          }
+        ]
+      }
+    ]
+  }
+}

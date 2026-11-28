@@ -1,0 +1,117 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "flag": "SG",
+  "legal_philosophy": "Agile voluntary technical governance & testing (IMDA GenAI + Agentic AI Frameworks, AI Verify) backed by binding PDPA privacy and MAS sectoral risk rules.",
+  "enforcement_status": "Voluntary + Sectoral Binding",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "Infocomm Media Development Authority (IMDA) & AI Verify Foundation",
+    "Personal Data Protection Commission (PDPC)",
+    "Monetary Authority of Singapore (MAS)"
+  ],
+  "official_sources": [
+    {
+      "title": "IMDA & AI Verify — Model AI Governance Framework for Generative & Agentic AI",
+      "url": "https://aiverifyfoundation.sg"
+    },
+    {
+      "title": "PDPC Singapore — Advisory Guidelines on Use of Personal Data in AI Systems",
+      "url": "https://www.pdpc.gov.sg"
+    },
+    {
+      "title": "Monetary Authority of Singapore (MAS) — FEAT & AI Risk Management",
+      "url": "https://www.mas.gov.sg"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2024-03-01", "event": "PDPC Advisory Guidelines on Personal Data in AI Recommendation & Decision Systems" },
+    { "date": "2024-05-30", "event": "IMDA Model AI Governance Framework for Generative AI (9 dimensions) launched" },
+    { "date": "2026-01-22", "event": "IMDA pioneering Model AI Governance Framework for Agentic AI released" },
+    { "date": "2026-06-01", "event": "MAS expanded binding AI risk management supervisory expectations for financial institutions" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": true,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 180,
+    "pii_retention_max_days": 90,
+    "incident_report_hours": 72,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": false
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "PDPA 2012 (amended) + PDPC AI Guidelines, IMDA Model Governance Frameworks for Generative AI & Agentic AI, Online Criminal Harms Act, and MAS AI Risk Guidelines.",
+      "citation": "PDPA 2012; IMDA GenAI (2024) & Agentic AI (2026) Frameworks",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-AGT-01"]
+    },
+    "legal_force": {
+      "summary": "IMDA Model Frameworks are voluntary international reference baselines; PDPA data protection and MAS financial AI governance directives are legally enforceable.",
+      "citation": "PDPA Part 4–6; MAS Notice / Guidelines on AI Risk",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "Impact × autonomy matrix: evaluates action reversibility, blast radius, financial/safety stakes, and degree of human-in/on/out-of-the-loop control.",
+      "citation": "IMDA Agentic AI Framework Pillar 1",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-GOV-01", "CTL-AGT-01"]
+    },
+    "foundation_genai": {
+      "summary": "9-dimension GenAI framework covering accountability across model/app layers, data provenance, standardized safety testing (Project Moonshot / AI Verify), and content provenance.",
+      "citation": "IMDA Model AI Governance Framework for GenAI (2024)",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-DOC-01", "CTL-SEC-01", "CTL-TRANS-02"]
+    },
+    "agentic_ai": {
+      "summary": "World-first dedicated Agentic AI Framework across 4 pillars: (1) upfront risk bounding & tool allowlists, (2) meaningful human accountability/checkpoints, (3) technical controls against cascading errors, (4) user empowerment.",
+      "citation": "IMDA Model AI Governance Framework for Agentic AI (2026)",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02", "CTL-HUM-01"]
+    },
+    "privacy_consent_data": {
+      "summary": "PDPA Consent & Notification Obligations apply to AI data collection, alongside Business Improvement and Research exceptions subject to strict data minimization & security safeguards.",
+      "citation": "PDPA Sec. 13–20, First & Second Schedules; PDPC AI Guidelines",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "PDPA Retention Limitation Obligation (Sec. 25) requires ceasing retention or irreversibly anonymizing personal data once the purpose is no longer served.",
+      "citation": "PDPA Sec. 16 (Withdrawal), Sec. 25 (Retention)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "Champions C2PA cryptographic provenance standards, synthetic content watermarking, and clear end-user disclosures when interacting with autonomous agents.",
+      "citation": "IMDA GenAI Dim. 6 & Agentic Pillar 4",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "Defines explicit human checkpoints before irreversible or high-impact agent actions (payments, external communications, record mutations) and mandatory kill-switches.",
+      "citation": "IMDA Agentic AI Framework Pillar 2 & 3",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-HUM-01", "CTL-AGT-02"]
+    },
+    "logging_and_incidents": {
+      "summary": "Mandates traceable action/tool execution logs for multi-step agents; PDPA requires notifying PDPC within 3 calendar days (72 hours) of a notifiable data breach.",
+      "citation": "PDPA Sec. 26D; IMDA Agentic Pillar 3",
+      "status": "In Force",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "PDPA applies to all private-sector organizations collecting, using, or disclosing personal data in Singapore regardless of whether the organization has a physical presence in Singapore.",
+      "citation": "PDPA Sec. 4, Sec. 26 (Transfer Limitation)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "PDPA financial penalties up to 10% of annual turnover in Singapore or SGD 1 million (whichever is higher) for data protection & security breaches.",
+      "citation": "PDPA Sec. 48J",
+      "status": "In Force",
+      "mapped_controls": ["CTL-SEC-01", "CTL-PRIV-01"]
+    }
+  }
+}

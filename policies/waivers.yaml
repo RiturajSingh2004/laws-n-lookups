@@ -1,0 +1,14 @@
+# =====================================================================
+# Laws N' Lookups — Time-Bounded Compliance Exception & Waiver Register
+# Expired waivers automatically fail `lnl-scan` and CI gates.
+# =====================================================================
+
+version: "1.0"
+waivers:
+  - waiver_id: WVR-2026-001
+    control_id: CTL-HUM-02
+    scope: pre_production_sandbox
+    approved_by: "AI Governance Lead (Sandbox Environment Only)"
+    justification: "Local EU/KR/CN in-country legal representatives are only required prior to public commercial rollout in those markets; tracked prior to production launch."
+    created_on: "2026-11-01"
+    expires_on: "2027-06-30"

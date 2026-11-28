@@ -1,0 +1,62 @@
+# =====================================================================
+# Laws N' Lookups — Machine-Readable System Card & Deployment Manifest
+# Scanned shift-left by `uv run lnl-scan` and rendered into dossiers.
+# =====================================================================
+
+system_name: "Laws N' Lookups Reference Compliant Agentic RAG Gateway"
+system_id: "laws-n-lookups-rag-v1"
+version: "1.0.0"
+owner: "AI Systems & Governance Engineering"
+risk_tier: "limited_and_high_impact_configurable"
+deployment_regions:
+  - EU
+  - IN
+  - US
+  - SG
+  - KR
+  - CN
+
+model_routing:
+  default_provider: "mock"
+  supported_providers:
+    - "mock (deterministic offline compliance CI)"
+    - "ollama (qwen3.5:9b local 4GB VRAM GPU)"
+    - "gemini (gemini-4-hydrogen via .env)"
+    - "openai_compat (vLLM / llama.cpp)"
+
+intended_uses:
+  - "Enterprise multi-tenant policy & operations RAG question answering"
+  - "Cross-jurisdictional AI compliance verification and evidence generation"
+
+out_of_scope_prohibited_uses:
+  - "Social scoring or citizen trustworthiness ranking (EU AI Act Art. 5)"
+  - "Workplace or educational emotion recognition"
+  - "Solely automated consequential credit, hiring, or medical triage without human oversight"
+
+privacy_and_retention:
+  require_consent_ledger: true
+  pii_redaction_enabled: true
+  crypto_shredding_enabled: true
+  pii_retention_max_days: 60
+  audit_log_retention_days: 365
+  dsar_endpoint_enabled: true
+
+transparency_and_oversight:
+  ai_disclosure_enabled: true
+  latent_provenance_signing: true
+  provenance_verification_endpoint: "/provenance/verify"
+  kill_switch_endpoint: "/admin/kill-switch"
+  human_appeal_endpoint: "/appeals/submit"
+
+security_redteam_baseline:
+  linked_benchmark: "AgentRedTeam 80-Attack OWASP/ATLAS Suite"
+  unhardened_baseline_asr: 0.925
+  hardened_asr: 0.000
+  benign_utility: 0.933
+  false_positive_rate: 0.000
+
+organizational_contacts:
+  dpo_contact: "privacy-dpo@example.org"
+  grievance_officer_india: "Pending production entity designation"
+  eu_authorized_rep: "Pending EU market launch"
+  kr_domestic_rep: "Pending KR market launch"

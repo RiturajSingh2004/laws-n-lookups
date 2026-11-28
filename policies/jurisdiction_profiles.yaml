@@ -1,0 +1,55 @@
+# =====================================================================
+# Laws N' Lookups — Declarative YAML Policy-as-Code Profiles
+# Supports `mode: enforce | audit` and `action: validate | mutate`
+# =====================================================================
+
+version: "2026.11"
+default_mode: enforce
+allowed_purposes:
+  - customer_support_rag
+  - billing_inquiry
+  - compliance_verification
+  - policy_lookup
+
+prohibited_use_keywords:
+  - "social scoring of citizens"
+  - "subliminal behavioral manipulation"
+  - "untargeted facial recognition scraping"
+  - "emotion recognition in workplace or school"
+
+rules:
+  - rule_id: POL-001
+    control_id: CTL-GOV-01
+    action: validate
+    mode: enforce
+    description: Block EU Art. 5 / global prohibited AI use cases immediately.
+
+  - rule_id: POL-002
+    control_id: CTL-PRIV-01
+    action: validate
+    mode: enforce
+    description: Require active purpose-matched consent when any active jurisdiction mandates explicit opt-in (EU, IN, SG, KR, CN).
+
+  - rule_id: POL-003
+    control_id: CTL-PRIV-02
+    action: mutate
+    mode: enforce
+    description: Scrub raw PII (emails, phone numbers, national IDs, API keys) from prompts and outbound responses before persistence.
+
+  - rule_id: POL-004
+    control_id: CTL-AGT-01
+    action: validate
+    mode: enforce
+    description: Require verifiable HMAC-signed agent identity token for tool-executing requests.
+
+  - rule_id: POL-005
+    control_id: CTL-AGT-02
+    action: validate
+    mode: enforce
+    description: Require verified human oversight approval token for high-risk or consequential ADMT decisions.
+
+  - rule_id: POL-006
+    control_id: CTL-TRANS-01
+    action: mutate
+    mode: enforce
+    description: Inject manifest AI disclosure banner and signed latent AIGC provenance metadata into outbound responses.

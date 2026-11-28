@@ -1,0 +1,46 @@
+name: Laws N' Lookups Compliance & Security CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  verify-compliance-by-design:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Set up Python 3.11 & sync dependencies via uv
+        run: |
+          uv python install 3.11
+          uv sync --extra dev
+
+      - name: Lint with ruff
+        run: uv run ruff check config.py compliance gcp_compliance evidence scanner tracker docs reports tests
+
+      - name: Run compliance, crypto-shredding, Merkle & schema test suite
+        run: uv run pytest -v
+
+      - name: Shift-Left Static AI Manifest Scan (SARIF 2.1.0)
+        run: uv run lnl-scan --sarif-out reports/compliance.sarif
+
+      - name: Upload SARIF to GitHub Code Scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: reports/compliance.sarif
+        continue-on-error: true
+
+      - name: Automated Live Evidence & OSCAL Dossier Gate
+        run: uv run lnl-audit --min-technical-score 95.0

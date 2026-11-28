@@ -1,0 +1,117 @@
+{
+  "code": "IN",
+  "name": "India",
+  "flag": "IN",
+  "legal_philosophy": "Consent-centric Digital Personal Data Protection (DPDP) statutory enforcement paired with pro-innovation IndiaAI Governance Guidelines and IT Rules synthetic media controls.",
+  "enforcement_status": "Phased Rollout",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "Ministry of Electronics and Information Technology (MeitY)",
+    "Data Protection Board of India (DPBI)",
+    "CERT-In & Sectoral Regulators (RBI, SEBI)"
+  ],
+  "official_sources": [
+    {
+      "title": "Digital Personal Data Protection Act, 2023 (MeitY Official Gazette)",
+      "url": "https://www.meity.gov.in/data-protection-framework"
+    },
+    {
+      "title": "IndiaAI Mission — AI Governance Guidelines",
+      "url": "https://indiaai.gov.in"
+    },
+    {
+      "title": "CERT-In Cybersecurity Directions (6-Hour Incident Reporting)",
+      "url": "https://www.cert-in.org.in"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2023-08-11", "event": "Digital Personal Data Protection (DPDP) Act, 2023 enacted" },
+    { "date": "2025-11-01", "event": "DPDP Rules notified with staggered institutional & compliance rollout" },
+    { "date": "2026-01-15", "event": "IndiaAI Governance Guidelines & RBI FREE-AI sectoral adoption" },
+    { "date": "2027-05-01", "event": "Full operational enforcement window for core DPDP Fiduciary obligations" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": true,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 180,
+    "pii_retention_max_days": 60,
+    "incident_report_hours": 6,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": false
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "Digital Personal Data Protection (DPDP) Act 2023 & DPDP Rules, Information Technology Act 2000 / IT Intermediary Rules, CERT-In Directions, and IndiaAI Governance Guidelines.",
+      "citation": "DPDP Act 2023 (No. 22 of 2023); IT Rules 2021",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-GOV-01", "CTL-PRIV-01"]
+    },
+    "legal_force": {
+      "summary": "DPDP Act, IT Rules, and CERT-In / RBI FREE-AI directives are legally binding; IndiaAI Governance Guidelines provide principles-based lifecycle accountability.",
+      "citation": "DPDP Act Sec. 3, Sec. 33; IT Act Sec. 79, 70B",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "Designates Significant Data Fiduciaries (SDFs) based on volume/sensitivity of personal data, risk to Data Principals, and sovereignty/electoral impact (DPDP Sec. 10).",
+      "citation": "DPDP Act Sec. 10(1)",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+    },
+    "foundation_genai": {
+      "summary": "SDFs must ensure algorithmic software does not pose risk to Data Principal rights; MeitY & IT Rules target bias, unlawful content, and unconsented personal data scraping.",
+      "citation": "DPDP Act Sec. 4, Sec. 10(2); MeitY AI Advisories",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-DOC-01", "CTL-SEC-01"]
+    },
+    "agentic_ai": {
+      "summary": "Agentic workflows processing personal data are bound by strict purpose limitation (only specified consented purpose) and Fiduciary liability even when sub-processors/tools execute actions.",
+      "citation": "DPDP Act Sec. 6(1), Sec. 8(1)–(2)",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-AGT-01", "CTL-AGT-02"]
+    },
+    "privacy_consent_data": {
+      "summary": "Requires itemized, clear notice in English/Eighth Schedule languages (Sec. 5) and free, specific, informed, unconditional, unambiguous consent with one-click withdrawal via Consent Managers (Sec. 6).",
+      "citation": "DPDP Act Sec. 5, Sec. 6, Sec. 7",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "Data Fiduciary MUST erase personal data immediately upon consent withdrawal or as soon as specified purpose is no longer served, unless statutory retention applies (Sec. 8(7), Sec. 12).",
+      "citation": "DPDP Act Sec. 8(7), Sec. 12(3)",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "IT Rules & MeitY advisories require intermediaries and GenAI platforms to label/embed permanent metadata identifiers on synthetic media and deepfakes to prevent misinformation.",
+      "citation": "IT (Intermediary Guidelines) Rules Rule 3(1)(b)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "Mandates accessible grievance redressal officers, Data Protection Officer (DPO) based in India for SDFs (Sec. 10(2)(a)), and human accountability in RBI financial AI.",
+      "citation": "DPDP Act Sec. 8(10), Sec. 10(2)(a), Sec. 13",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-HUM-01", "CTL-HUM-02"]
+    },
+    "logging_and_incidents": {
+      "summary": "Every personal data breach must be reported to both the Data Protection Board and each affected Data Principal (DPDP Sec. 8(6)); CERT-In mandates 6-hour cyber incident reporting & 180-day ICT logs.",
+      "citation": "DPDP Act Sec. 8(6); CERT-In Directions Apr 2022",
+      "status": "In Force",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "Applies to processing of digital personal data outside India if connected with offering goods or services to Data Principals within India; government may restrict transfers to blacklisted territories.",
+      "citation": "DPDP Act Sec. 3(b), Sec. 16",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-GOV-01", "CTL-HUM-02"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "Up to INR 250 Crore (~$30M) for failure to maintain reasonable security safeguards preventing breach; INR 200 Crore for failure to notify breaches or children's data violations.",
+      "citation": "DPDP Act Schedule (Sec. 33)",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-SEC-01", "CTL-LOG-02"]
+    }
+  }
+}

@@ -1,0 +1,312 @@
+# =====================================================================
+# Laws N' Lookups — Master "Check Once -> Map to N Frameworks" Control Matrix
+# Each control links directly to executable code, automated pytest IDs,
+# scoring weights, and statutory articles across all 6 jurisdictions.
+# =====================================================================
+
+version: "1.0.0"
+controls:
+  - id: CTL-GOV-01
+    title: Multi-Jurisdiction High-Water-Mark Policy Gate & OPA Rego Contract
+    category: Governance & Policy-as-Code
+    weight: 10
+    automated: true
+    code_ref: compliance/policy_gate.py
+    test_ref: tests/test_compliance_suite.py::test_high_water_mark_jurisdiction_union
+    description: Resolves the strictest union of active regional obligations (audit/enforce, validate/mutate) with SHA-256 policy bundle hashing.
+    mappings:
+      EU: "EU AI Act Art. 9, Art. 17"
+      US: "NIST AI RMF GOVERN 1.1, 1.2; Cal. SB 942"
+      IN: "DPDP Act Sec. 4, Sec. 8; IndiaAI Principle 7"
+      SG: "IMDA GenAI Dim. 1; Agentic Pillar 1"
+      KR: "AI Basic Act Art. 34"
+      CN: "GenAI Measures Art. 4, Art. 17"
+      NIST_AI_RMF: "GOVERN-1.1, GOVERN-1.2"
+      ISO_42001: "Clause 5.2, Annex A.2.2"
+      OWASP_AGENTIC: "ASI02"
+
+  - id: CTL-PRIV-01
+    title: Verifiable Consent & Purpose-Limitation Enforcement Ledger
+    category: Privacy & Data Protection
+    weight: 10
+    automated: true
+    code_ref: compliance/privacy_ledger.py
+    test_ref: tests/test_compliance_suite.py::test_consent_and_purpose_limitation_gate
+    description: Requires active, unwithdrawn, purpose-scoped consent prior to processing personal data and supports instant withdrawal & DSAR export.
+    mappings:
+      EU: "GDPR Art. 5(1)(b), Art. 6, Art. 7"
+      US: "CCPA/CPRA § 1798.100, § 1798.120"
+      IN: "DPDP Act Sec. 5 (Notice), Sec. 6 (Consent)"
+      SG: "PDPA Sec. 13–18 (Consent & Purpose)"
+      KR: "PIPA Art. 15, Art. 18"
+      CN: "PIPL Art. 13, Art. 14; GenAI Measures Art. 11"
+      NIST_AI_RMF: "MAP-2.3, MANAGE-2.2"
+      ISO_42001: "Annex A.7.2, A.7.3"
+      OWASP_AGENTIC: "LLM02"
+
+  - id: CTL-PRIV-02
+    title: Pre-Inference & Egress PII Minimizer / DLP Redactor
+    category: Privacy & Data Protection
+    weight: 8
+    automated: true
+    code_ref: compliance/policy_gate.py
+    test_ref: tests/test_compliance_suite.py::test_pii_redaction_and_data_minimization
+    description: Inspects and redacts raw emails, phone numbers, national IDs (SSN/Aadhaar-like), and bearer secrets (local regex + optional GCP Cloud DLP).
+    mappings:
+      EU: "GDPR Art. 5(1)(c), Art. 25; EU AI Act Art. 10"
+      US: "NIST AI 600-1 Data Privacy; CCPA § 1798.100(c)"
+      IN: "DPDP Act Sec. 8(5) Reasonable Security Safeguards"
+      SG: "PDPA Sec. 24 Protection Obligation; PDPC AI Guidelines"
+      KR: "PIPA Art. 29 Safety Measures"
+      CN: "PIPL Art. 51; GenAI Measures Art. 7"
+      NIST_AI_RMF: "MEASURE-2.10"
+      ISO_42001: "Annex A.7.4"
+      OWASP_AGENTIC: "LLM02"
+
+  - id: CTL-PRIV-03
+    title: Per-Subject Cryptographic Right-to-Erasure (Crypto-Shredding)
+    category: Privacy & Retention
+    weight: 10
+    automated: true
+    code_ref: compliance/crypto_shredder.py
+    test_ref: tests/test_compliance_suite.py::test_crypto_shredding_preserves_merkle_audit
+    description: Encrypts subject records with unique AES-256-GCM DEKs (or GCP KMS) and destroys the subject DEK on DSAR erasure—rendering PII unrecoverable without breaking immutable audit hashes.
+    mappings:
+      EU: "GDPR Art. 17 (Right to Erasure) + EU AI Act Art. 12/19"
+      US: "CCPA § 1798.105 (Right to Delete)"
+      IN: "DPDP Act Sec. 8(7), Sec. 12(3) (Erasure)"
+      SG: "PDPA Sec. 16, Sec. 25"
+      KR: "PIPA Art. 21, Art. 36 (Destruction)"
+      CN: "PIPL Art. 47 (Deletion Right)"
+      NIST_AI_RMF: "MANAGE-2.4"
+      ISO_42001: "Annex A.7.5"
+      OWASP_AGENTIC: "LLM02"
+
+  - id: CTL-RET-01
+    title: Jurisdiction-Scoped TTL Retention & Verifiable Purge Scheduler
+    category: Privacy & Retention
+    weight: 8
+    automated: true
+    code_ref: compliance/retention.py
+    test_ref: tests/test_compliance_suite.py::test_retention_ttl_purge_and_audit_floor
+    description: Enforces maximum PII retention ceilings while preserving minimum statutory non-PII security audit log retention floors (e.g., 180–365 days).
+    mappings:
+      EU: "EU AI Act Art. 19(1) (6-mo floor); GDPR Art. 5(1)(e)"
+      US: "CCPA § 1798.100(a)(3)"
+      IN: "DPDP Act Sec. 8(7); CERT-In 180-Day Log Rule"
+      SG: "PDPA Sec. 25 Retention Limitation"
+      KR: "PIPA Art. 21; AI Basic Act Art. 34"
+      CN: "PIPL Art. 19; Cybersecurity Law Art. 21 (6-mo floor)"
+      NIST_AI_RMF: "GOVERN-1.5"
+      ISO_42001: "Annex A.7.5"
+      OWASP_AGENTIC: "ASI10"
+
+  - id: CTL-LOG-01
+    title: Policy-Versioned Merkle + SHA-256 Flight Recorder Audit Log
+    category: Auditability & Forensics
+    weight: 10
+    automated: true
+    code_ref: compliance/merkle_audit.py
+    test_ref: tests/test_compliance_suite.py::test_merkle_flight_recorder_inclusion_and_tamper
+    description: Records every decision with HMAC-signed agent_id, policy_bundle_sha256, SHA-256 hash chain, Merkle root proofs, and OCSF SIEM export.
+    mappings:
+      EU: "EU AI Act Art. 12 (Record-Keeping)"
+      US: "NIST AI RMF MEASURE 2.5, MANAGE 4.1"
+      IN: "CERT-In ICT Logging; IndiaAI Accountability"
+      SG: "IMDA Agentic AI Framework Pillar 3"
+      KR: "AI Basic Act Art. 32, Art. 34"
+      CN: "Cybersecurity Law Art. 21"
+      NIST_AI_RMF: "MEASURE-2.5, MANAGE-4.1"
+      ISO_42001: "Annex A.6.2.8 (Event Logging)"
+      OWASP_AGENTIC: "ASI10"
+
+  - id: CTL-LOG-02
+    title: Jurisdiction SLA Breach & Serious Incident Alerting Workflow
+    category: Auditability & Forensics
+    weight: 7
+    automated: true
+    code_ref: compliance/gateway_app.py
+    test_ref: tests/test_compliance_suite.py::test_incident_sla_compute_smallest_window
+    description: Computes the strictest notification deadline across active regions (e.g., 6h CERT-In / 24h CAC / 72h GDPR-PDPA-PIPA) and emits OCSF incident payloads.
+    mappings:
+      EU: "EU AI Act Art. 73; GDPR Art. 33 (72h)"
+      US: "SEC Item 1.05; NIST MANAGE 4.3"
+      IN: "DPDP Act Sec. 8(6); CERT-In (6h)"
+      SG: "PDPA Sec. 26D (72h)"
+      KR: "PIPA Art. 34 (72h); AI Basic Act Art. 32"
+      CN: "CAC Incident Reporting Measures (1h–24h)"
+      NIST_AI_RMF: "MANAGE-4.3"
+      ISO_42001: "Clause 10.1"
+      OWASP_AGENTIC: "ASI08"
+
+  - id: CTL-TRANS-01
+    title: Manifest User AI Disclosure & Consequential ADMT Notice Mutator
+    category: Transparency & Provenance
+    weight: 8
+    automated: true
+    code_ref: compliance/provenance.py
+    test_ref: tests/test_compliance_suite.py::test_manifest_and_latent_provenance_verification
+    description: Mutates outbound responses to include clear human-visible AI interaction & synthetic output disclosures per regional templates.
+    mappings:
+      EU: "EU AI Act Art. 50(1), Art. 50(4)"
+      US: "Cal. SB 942 § 22757.3; CO SB 26-189 ADMT Notice"
+      IN: "IT Rules Rule 3(1)(b); IndiaAI Transparency"
+      SG: "IMDA Agentic Pillar 4; GenAI Dim. 6"
+      KR: "AI Basic Act Art. 31(1) Prior Notice"
+      CN: "CAC Labeling Measures (2025) Explicit Label; GB 45438-2025"
+      NIST_AI_RMF: "MAP-3.4, GOVERN-4.2"
+      ISO_42001: "Annex A.8.2"
+      OWASP_AGENTIC: "LLM09"
+
+  - id: CTL-TRANS-02
+    title: Signed Latent Provenance Envelope & Public Verification Endpoint
+    category: Transparency & Provenance
+    weight: 9
+    automated: true
+    code_ref: compliance/provenance.py
+    test_ref: tests/test_compliance_suite.py::test_manifest_and_latent_provenance_verification
+    description: Attaches HMAC-SHA256 signed machine-readable provenance metadata (model ID, timestamp, content SHA-256, AIGC descriptor) and exposes `/provenance/verify`.
+    mappings:
+      EU: "EU AI Act Art. 50(2) Machine-Readable Marking"
+      US: "Cal. SB 942 § 22757.2 Latent Disclosure & Detection Tool"
+      IN: "MeitY Synthetic Media Metadata Identifier"
+      SG: "IMDA C2PA Content Provenance Alignment"
+      KR: "AI Basic Act Art. 31(2) Machine-Readable Labeling"
+      CN: "GB 45438-2025 Implicit AIGC Metadata Field"
+      NIST_AI_RMF: "MEASURE-2.8, AI-600-1 Content Provenance"
+      ISO_42001: "Annex A.8.3"
+      OWASP_AGENTIC: "ASI09"
+
+  - id: CTL-AGT-01
+    title: Cryptographic Agent Identity Attribution & Tool-Boundary Scoping
+    category: Agentic Governance
+    weight: 8
+    automated: true
+    code_ref: compliance/agent_identity.py
+    test_ref: tests/test_compliance_suite.py::test_agent_identity_signature_and_kill_switch
+    description: Issues verifiable signed agent tokens (`agent_id` + allowed tools + risk tier) and blocks unauthorized or spoofed sub-agent tool execution.
+    mappings:
+      EU: "EU AI Act Art. 9, Art. 15"
+      US: "NIST AI 600-1 GV-1.3"
+      IN: "DPDP Act Sec. 8(2) Processor Governance"
+      SG: "IMDA Agentic AI Framework Pillar 1"
+      KR: "AI Basic Act Art. 34"
+      CN: "Cybersecurity Law AI Infrastructure Controls"
+      NIST_AI_RMF: "GOVERN-2.1, MANAGE-2.1"
+      ISO_42001: "Annex A.6.2.6"
+      OWASP_AGENTIC: "ASI03, ASI02"
+
+  - id: CTL-AGT-02
+    title: Runtime Kill-Switch & High-Impact Human-in-the-Loop Gate
+    category: Agentic Governance
+    weight: 8
+    automated: true
+    code_ref: compliance/gateway_app.py
+    test_ref: tests/test_compliance_suite.py::test_agent_identity_signature_and_kill_switch
+    description: Provides an immediate audited `/admin/kill-switch` halt and blocks high-risk/consequential actions lacking a verified human approval token.
+    mappings:
+      EU: "EU AI Act Art. 14(4)(e) Stop Button; GDPR Art. 22"
+      US: "CO SB 26-189; NIST MANAGE 2.4"
+      IN: "RBI FREE-AI Human-in-the-Loop; IndiaAI Safety"
+      SG: "IMDA Agentic AI Framework Pillar 2 & 3"
+      KR: "AI Basic Act Art. 34; PIPA Art. 37-2"
+      CN: "GenAI Measures Art. 14; PIPL Art. 24"
+      NIST_AI_RMF: "MANAGE-2.4"
+      ISO_42001: "Annex A.9.3 (Human Oversight)"
+      OWASP_AGENTIC: "ASI08, ASI10"
+
+  - id: CTL-SEC-01
+    title: Shift-Left SARIF Manifest Scanner & Adversarial Red-Team Gate
+    category: Security & Testing
+    weight: 7
+    automated: true
+    code_ref: scanner/manifest_scanner.py
+    test_ref: tests/test_compliance_suite.py::test_shift_left_manifest_scanner_and_sarif
+    description: Scans configs, Dockerfiles, system cards, and waivers pre-deploy (SARIF 2.1.0) and ingests adversarial ASR metrics from red-team runs.
+    mappings:
+      EU: "EU AI Act Art. 15, Art. 55(1)(b) Adversarial Testing"
+      US: "NIST AI 600-1 MEASURE 2.6, 2.7"
+      IN: "DPDP Act Sec. 8(5) Safeguards"
+      SG: "IMDA Project Moonshot / AI Verify Safety Testing"
+      KR: "AI Basic Act Art. 32, 34"
+      CN: "TC260-003 Pre-Launch Safety Evaluation"
+      NIST_AI_RMF: "MEASURE-2.6, MEASURE-2.7"
+      ISO_42001: "Annex A.6.2.4 (Verification & Validation)"
+      OWASP_AGENTIC: "ASI01, LLM01"
+
+  - id: CTL-DOC-01
+    title: Automated System Card, EU Annex IV & OSCAL Evidence Dossier
+    category: Documentation & Evidence
+    weight: 7
+    automated: true
+    code_ref: evidence/report_builder.py
+    test_ref: tests/test_compliance_suite.py::test_evidence_dossier_oscal_ocsf_generation
+    description: Compiles live telemetry, Merkle roots, DSAR proofs, and control results into System Card, Annex IV Tech Doc, CSV, and NIST OSCAL JSON.
+    mappings:
+      EU: "EU AI Act Art. 11, Annex IV, Art. 53"
+      US: "NIST AI RMF MAP 1.6; Cal. AB 2013"
+      IN: "DPDP Act Sec. 10(2)(c) Periodic Audit"
+      SG: "IMDA GenAI Dim. 2 & AI Verify Report"
+      KR: "AI Basic Act Art. 34 Documentation"
+      CN: "CAC Algorithm Filing Dossier"
+      NIST_AI_RMF: "GOVERN-1.4, MAP-1.6"
+      ISO_42001: "Clause 7.5, Annex A.6.2.7"
+      OWASP_AGENTIC: "ASI10"
+
+  - id: CTL-DOC-02
+    title: Automated FRIA / DPIA / AIIA Algorithmic Impact Assessment
+    category: Documentation & Evidence
+    weight: 6
+    automated: true
+    code_ref: evidence/report_builder.py
+    test_ref: tests/test_compliance_suite.py::test_evidence_dossier_oscal_ocsf_generation
+    description: Generates structured Fundamental Rights, Data Protection, and Agentic Impact Assessments grounded in active jurisdictions and risk tier.
+    mappings:
+      EU: "EU AI Act Art. 27 (FRIA); GDPR Art. 35 (DPIA)"
+      US: "NIST AI RMF MAP 5.1"
+      IN: "DPDP Act Sec. 10(2)(c) (SDF DPIA)"
+      SG: "IMDA Agentic Pillar 1 Upfront Risk Assessment"
+      KR: "AI Basic Act Art. 35 Impact Assessment"
+      CN: "PIPL Art. 55 Personal Information Protection Impact Assessment"
+      NIST_AI_RMF: "MAP-5.1"
+      ISO_42001: "Clause 6.1.4, Annex A.5"
+      OWASP_AGENTIC: "ASI02"
+
+  - id: CTL-HUM-01
+    title: Automated Decision Appeal & Grievance Redressal Endpoint
+    category: Human Rights & Redress
+    weight: 6
+    automated: true
+    code_ref: compliance/gateway_app.py
+    test_ref: tests/test_compliance_suite.py::test_human_contestability_and_appeal_ticket
+    description: Allows users to contest automated outputs, request human review, and receive a tracked grievance ticket ID with statutory response SLA.
+    mappings:
+      EU: "EU AI Act Art. 86 (Right to Explanation); GDPR Art. 22(3)"
+      US: "CO SB 26-189 Adverse Decision Appeal"
+      IN: "DPDP Act Sec. 13 (Grievance Redressal)"
+      SG: "IMDA Agentic Pillar 4 User Redress"
+      KR: "PIPA Art. 37-2 Automated Decision Refusal/Explanation"
+      CN: "PIPL Art. 24; GenAI Measures Art. 15"
+      NIST_AI_RMF: "GOVERN-4.3, MANAGE-4.2"
+      ISO_42001: "Annex A.8.4 (Concern Reporting)"
+      OWASP_AGENTIC: "ASI09"
+
+  - id: CTL-HUM-02
+    title: Designated DPO & In-Country Authorized Representative Attestation
+    category: Organizational Governance
+    weight: 6
+    automated: false
+    requires_human_attestation: true
+    code_ref: policies/system_card.yaml
+    test_ref: tests/test_compliance_suite.py::test_readiness_score_separates_human_attestation
+    description: Organisational appointment of EU Art. 22/54 Rep, South Korea Art. 36 Domestic Rep, China PIPL Art. 53 Rep, and India SDF DPO—explicitly tracked as Human Attestation rather than overstated as code-automated.
+    mappings:
+      EU: "EU AI Act Art. 22, Art. 54; GDPR Art. 27, 37"
+      US: "NIST AI RMF GOVERN 2.1"
+      IN: "DPDP Act Sec. 10(2)(a) India-Based DPO"
+      SG: "PDPA Sec. 11(3) Data Protection Officer"
+      KR: "AI Basic Act Art. 36 Domestic Representative"
+      CN: "PIPL Art. 52–53 Local Representative"
+      NIST_AI_RMF: "GOVERN-2.1"
+      ISO_42001: "Clause 5.3"
+      OWASP_AGENTIC: "ASI03"

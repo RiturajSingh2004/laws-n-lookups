@@ -1,0 +1,117 @@
+{
+  "code": "CN",
+  "name": "China",
+  "flag": "CN",
+  "legal_philosophy": "Prescriptive multi-agency binding rules (CAC, MIIT, MPS) centered on algorithm registry filing, mandatory explicit + implicit content labeling, and data/cybersecurity controls.",
+  "enforcement_status": "In Force",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "Cyberspace Administration of China (CAC)",
+    "Ministry of Industry and Information Technology (MIIT)",
+    "TC260 (National Cybersecurity Standardization Technical Committee)"
+  ],
+  "official_sources": [
+    {
+      "title": "Cyberspace Administration of China (CAC) — Regulatory Releases",
+      "url": "https://www.cac.gov.cn"
+    },
+    {
+      "title": "OECD.AI Policy Observatory — China AI Governance Policies",
+      "url": "https://oecd.ai/en/dashboards/countries/China"
+    },
+    {
+      "title": "National People's Congress — Personal Information Protection Law (PIPL)",
+      "url": "https://en.npc.gov.cn"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2023-01-10", "event": "CAC Deep Synthesis Provisions entered into force" },
+    { "date": "2023-08-15", "event": "Interim Measures for the Management of Generative AI Services effective" },
+    { "date": "2025-09-01", "event": "Measures for Identification of AI-Generated Synthetic Content & GB 45438-2025 mandatory" },
+    { "date": "2026-01-01", "event": "Amended Cybersecurity Law AI safety & governance provisions effective" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": true,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 180,
+    "pii_retention_max_days": 60,
+    "incident_report_hours": 24,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": true
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "CAC Generative AI Interim Measures (2023), Deep Synthesis Provisions, AI Synthetic Content Labeling Measures & GB 45438-2025 (2025), Algorithm Recommendation Provisions, PIPL, Data Security Law, and amended Cybersecurity Law.",
+      "citation": "CAC Order No. 15 (2023); GB 45438-2025; PIPL",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-TRANS-02"]
+    },
+    "legal_force": {
+      "summary": "Strictly binding departmental regulations and mandatory national standards (GB) backed by pre-launch algorithm filing, security assessments, and app-store takedowns.",
+      "citation": "GenAI Measures Art. 17, Art. 21",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "Classifies public-facing AI services with 'public opinion attributes or social mobilization capabilities' for mandatory CAC security assessment and Algorithm Registry filing.",
+      "citation": "GenAI Measures Art. 3, Art. 17",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+    },
+    "foundation_genai": {
+      "summary": "Public-facing LLM/GenAI providers must pass pre-deployment safety evaluations (TC260 training corpus & refusal benchmarks), ensure lawful IP/training data provenance, and block prohibited content.",
+      "citation": "GenAI Measures Art. 4, Art. 7, Art. 14; TC260-003",
+      "status": "In Force",
+      "mapped_controls": ["CTL-DOC-01", "CTL-SEC-01"]
+    },
+    "agentic_ai": {
+      "summary": "Autonomous & anthropomorphic AI services must prevent user addiction/manipulation, log tool/network execution per Cybersecurity Law, and restrict unauthorized cross-border data calls.",
+      "citation": "Cybersecurity Law (2026); GenAI Measures Art. 10, 14",
+      "status": "In Force",
+      "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02"]
+    },
+    "privacy_consent_data": {
+      "summary": "PIPL mandates separate explicit consent for sensitive personal data & cross-border transfers; GenAI Measures Art. 11 prohibits unlawfully retaining user input prompts or profiling identities.",
+      "citation": "PIPL Art. 13, 29, 39; GenAI Measures Art. 7, Art. 11",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "PIPL Art. 19 & 47 require minimum necessary retention and prompt deletion upon purpose completion or consent withdrawal, while network logs must be retained at least 6 months.",
+      "citation": "PIPL Art. 19, 47; Cybersecurity Law Art. 21",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "Strictest dual-labeling mandate globally (Sept 2025 Measures + GB 45438-2025): requires BOTH explicit visible/audible labels AND implicit file metadata (`AIGC` JSON field with provider ID & content ID); stripping metadata is unlawful.",
+      "citation": "CAC Labeling Measures (2025) Art. 4–10; GB 45438-2025",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "PIPL Art. 24 allows individuals to refuse automated decisions with major impact; GenAI Measures Art. 14–15 require rapid human review/takedown workflows and user complaint channels.",
+      "citation": "PIPL Art. 24; GenAI Measures Art. 14, 15",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-01"]
+    },
+    "logging_and_incidents": {
+      "summary": "6-month mandatory network/inference audit log retention; critical cybersecurity/data incidents must be reported to CAC/regulators within 1–24 hours depending on severity tier.",
+      "citation": "Cybersecurity Law Art. 21; CAC Incident Reporting Measures (2025)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "Foreign GenAI services not filed/approved are blocked from public domestic distribution; PIPL Art. 3(2) requires overseas processors of PRC residents' data to establish a local entity/representative.",
+      "citation": "GenAI Measures Art. 2, Art. 20; PIPL Art. 3, Art. 53",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-02"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "Service suspension/app removal under GenAI Measures, Cybersecurity Law fines up to RMB 10M, and PIPL penalties up to RMB 50M or 5% of preceding year turnover.",
+      "citation": "GenAI Measures Art. 21; PIPL Art. 66",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-TRANS-02"]
+    }
+  }
+}

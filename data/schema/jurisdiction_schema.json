@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Laws N' Lookups Jurisdiction Regulatory Profile",
+  "type": "object",
+  "required": [
+    "code",
+    "name",
+    "flag",
+    "legal_philosophy",
+    "enforcement_status",
+    "last_verified_date",
+    "primary_regulators",
+    "official_sources",
+    "key_milestones",
+    "runtime_defaults",
+    "dimensions"
+  ],
+  "properties": {
+    "code": { "type": "string", "enum": ["EU", "US", "IN", "SG", "KR", "CN"] },
+    "name": { "type": "string", "minLength": 2 },
+    "flag": { "type": "string" },
+    "legal_philosophy": { "type": "string", "minLength": 10 },
+    "enforcement_status": {
+      "type": "string",
+      "enum": ["In Force", "Phased Rollout", "Sectoral & State", "Voluntary + Sectoral Binding"]
+    },
+    "last_verified_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "primary_regulators": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "official_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https://" }
+        }
+      }
+    },
+    "key_milestones": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["date", "event"],
+        "properties": {
+          "date": { "type": "string" },
+          "event": { "type": "string" }
+        }
+      }
+    },
+    "runtime_defaults": {
+      "type": "object",
+      "required": [
+        "require_explicit_consent",
+        "require_ai_disclosure",
+        "require_latent_provenance",
+        "audit_retention_days",
+        "pii_retention_max_days",
+        "incident_report_hours",
+        "require_human_oversight_high_risk",
+        "require_local_representative"
+      ],
+      "properties": {
+        "require_explicit_consent": { "type": "boolean" },
+        "require_ai_disclosure": { "type": "boolean" },
+        "require_latent_provenance": { "type": "boolean" },
+        "audit_retention_days": { "type": "integer", "minimum": 30 },
+        "pii_retention_max_days": { "type": "integer", "minimum": 1 },
+        "incident_report_hours": { "type": "integer", "minimum": 1 },
+        "require_human_oversight_high_risk": { "type": "boolean" },
+        "require_local_representative": { "type": "boolean" }
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "primary_statutes",
+        "legal_force",
+        "risk_classification",
+        "foundation_genai",
+        "agentic_ai",
+        "privacy_consent_data",
+        "retention_and_erasure",
+        "transparency_watermarking",
+        "human_oversight",
+        "logging_and_incidents",
+        "extraterritorial_scope",
+        "penalties_and_deadlines"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["summary", "citation", "status", "mapped_controls"],
+        "properties": {
+          "summary": { "type": "string", "minLength": 15 },
+          "citation": { "type": "string", "minLength": 3 },
+          "status": {
+            "type": "string",
+            "enum": ["In Force", "Phasing In", "State/Sectoral", "Voluntary Guidance"]
+          },
+          "mapped_controls": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^CTL-[A-Z]+-\\d{2}$" }
+          }
+        }
+      }
+    }
+  }
+}

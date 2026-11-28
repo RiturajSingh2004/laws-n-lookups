@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "LawsNLookups-Manifest-Scanner",
+          "version": "1.0.0",
+          "informationUri": "https://github.com/RiturajSingh2004/laws-n-lookups",
+          "rules": [
+            {
+              "id": "SCAN-001",
+              "name": "CTL-DOC-01",
+              "shortDescription": {
+                "text": "System card defines intended uses, prohibited uses, privacy, and oversight."
+              },
+              "help": {
+                "text": "Populate `intended_uses`, `out_of_scope_prohibited_uses`, `privacy_and_retention`, and `transparency_and_oversight` in `policies/system_card.yaml`."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-DOC-01"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-002",
+              "name": "CTL-RET-01",
+              "shortDescription": {
+                "text": "Retention bounds compliant (PII max=60d <= 90d, Audit floor=365d >= 180d)."
+              },
+              "help": {
+                "text": "Set `pii_retention_max_days <= 90` and `audit_log_retention_days >= 180`."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-RET-01"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-003",
+              "name": "CTL-TRANS-02",
+              "shortDescription": {
+                "text": "Manifest AI disclosure and signed latent provenance enabled."
+              },
+              "help": {
+                "text": "Enable `ai_disclosure_enabled: true` and `latent_provenance_signing: true` for EU Art. 50 / CA SB 942 / CN GB 45438."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-TRANS-02"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-004",
+              "name": "CTL-PRIV-03",
+              "shortDescription": {
+                "text": "Per-subject crypto-shredding and DSAR endpoints enabled."
+              },
+              "help": {
+                "text": "Enable `crypto_shredding_enabled: true` and `dsar_endpoint_enabled: true`."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-PRIV-03"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-005",
+              "name": "CTL-GOV-01",
+              "shortDescription": {
+                "text": "Zero expired compliance waivers."
+              },
+              "help": {
+                "text": "Remediate the underlying control or renew executive approval in `policies/waivers.yaml`."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-GOV-01"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-006",
+              "name": "CTL-GOV-01",
+              "shortDescription": {
+                "text": "Portable OPA Rego bundle present and defines `deny_reasons`."
+              },
+              "help": {
+                "text": "Maintain `policies/rego/ai_compliance.rego` synchronized with YAML policy rules."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-GOV-01"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-007",
+              "name": "CTL-SEC-01",
+              "shortDescription": {
+                "text": "`.dockerignore` excludes `.env` secrets from container image layers."
+              },
+              "help": {
+                "text": "Add `.env` and `.env.*` to `.dockerignore`."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-SEC-01"
+                ]
+              }
+            },
+            {
+              "id": "SCAN-008",
+              "name": "CTL-SEC-01",
+              "shortDescription": {
+                "text": "Zero hardcoded API secrets found in policy manifests."
+              },
+              "help": {
+                "text": "Move all credentials exclusively to gitignored `.env` or Secret Manager."
+              },
+              "properties": {
+                "tags": [
+                  "ai-compliance",
+                  "CTL-SEC-01"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "results": []
+    }
+  ]
+}

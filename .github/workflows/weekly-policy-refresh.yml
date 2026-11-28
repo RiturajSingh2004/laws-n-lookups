@@ -1,0 +1,42 @@
+name: Weekly Global AI Policy Feed Refresh
+
+on:
+  schedule:
+    # Runs free every Monday at 06:00 UTC on public GitHub repositories
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  weekly-regulatory-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv & sync environment
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+      - run: |
+          uv python install 3.11
+          uv sync --extra dev
+
+      - name: Fetch official US/EU/IN/SG/KR/CN feeds & recompile static bundle
+        run: uv run lnl-sync --live --pr-body-out /tmp/regulatory_pr.md
+
+      - name: Validate schemas & regression suite before publishing
+        run: uv run pytest -q
+
+      - name: Auto-commit verified feed updates to main (triggers GitHub Pages deploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/regulatory_feed.json data/changelog.json site/data_bundle.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(policy-radar): weekly automated official AI policy feed sync"
+            git push origin main
+          fi

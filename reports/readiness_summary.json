@@ -1,0 +1,157 @@
+{
+  "generated_utc": "2026-11-28T19:13:59.789751+00:00",
+  "high_water_mark": {
+    "active_jurisdictions": [
+      "CN",
+      "EU",
+      "IN",
+      "KR",
+      "SG",
+      "US"
+    ],
+    "policy_bundle_sha256": "e78bef23f3d609ce2ee8a9a07674c3aa2a8a729463a1448afe3af8ce5582295b",
+    "pii_retention_max_days": 60,
+    "audit_retention_days": 365,
+    "incident_report_hours": 6
+  },
+  "merkle_verification": {
+    "verified": true,
+    "records_checked": 4,
+    "merkle_root": "a15e4dd51586805d76a36e9aa6b95a33b1fa119823e45702b72d2afbddd168f3",
+    "tail_event_hash": "cfe269992f87ba5f340c64d51cafe2be39a37b1a29b736b02507bb5c35aa9440",
+    "status": "verified_ok"
+  },
+  "scan_passed_count": 8,
+  "scan_total_count": 8,
+  "control_results": {
+    "CTL-GOV-01": {
+      "status": "PASS",
+      "evidence": "Prohibited Art.5 blocked; policy_bundle_sha256=e78bef23f3d609ce..."
+    },
+    "CTL-PRIV-01": {
+      "status": "PASS",
+      "evidence": "Unconsented PII denied (['missing_explicit_purpose_consent']); consent CNS-01ABD64780F9052D allowed."
+    },
+    "CTL-PRIV-02": {
+      "status": "PASS",
+      "evidence": "Email & phone PII scrubbed prior to LLM call and persistence."
+    },
+    "CTL-PRIV-03": {
+      "status": "PASS",
+      "evidence": "AES-256-GCM DEK destroyed (receipt=5438a09379b9bbdf...); Merkle log remained intact."
+    },
+    "CTL-RET-01": {
+      "status": "PASS",
+      "evidence": "Strictest union enforced: PII max=60d (IN/CN), Audit floor=365d (KR)."
+    },
+    "CTL-LOG-01": {
+      "status": "PASS",
+      "evidence": "4 hash-chained events verified; Merkle root=a15e4dd51586805d...; 4 OCSF records exported."
+    },
+    "CTL-LOG-02": {
+      "status": "PASS",
+      "evidence": "Strictest breach notification window resolved to 6h (India CERT-In) across 6 jurisdictions."
+    },
+    "CTL-TRANS-01": {
+      "status": "PASS",
+      "evidence": "Manifest AI generation disclosure banner mutated onto outbound response."
+    },
+    "CTL-TRANS-02": {
+      "status": "PASS",
+      "evidence": "HMAC-SHA256 latent AIGC envelope verified (`trace_id=AIGC-3221CB84923EB446`)."
+    },
+    "CTL-AGT-01": {
+      "status": "PASS",
+      "evidence": "Signed `agent_id` token with tool allowlist verified before execution."
+    },
+    "CTL-AGT-02": {
+      "status": "PASS",
+      "evidence": "Kill-switch halted execution immediately and high-risk action verified HITL token."
+    },
+    "CTL-SEC-01": {
+      "status": "PASS",
+      "evidence": "Shift-left SARIF scan passed 8/8 checks."
+    },
+    "CTL-DOC-01": {
+      "status": "PASS",
+      "evidence": "Automated System Card, EU Annex IV, CSV & NIST OSCAL v1.1.2 generated."
+    },
+    "CTL-DOC-02": {
+      "status": "PASS",
+      "evidence": "Automated FRIA + DPDP/GDPR DPIA + SG Agentic Impact Assessment generated."
+    },
+    "CTL-HUM-01": {
+      "status": "PASS",
+      "evidence": "Human contestability ticket `APL-6848156306C9` logged with 6h SLA."
+    },
+    "CTL-HUM-02": {
+      "status": "WAIVED_SANDBOX_ATTESTATION_PENDING",
+      "evidence": "Active sandbox waiver `WVR-2026-001` (expires 2027-06-30); requires legal entity DPO/Local Rep designation before commercial launch."
+    }
+  },
+  "readiness_by_framework": {
+    "EU": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "US": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "IN": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "SG": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "KR": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "CN": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "NIST_AI_RMF": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "ISO_42001": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    },
+    "OWASP_AGENTIC": {
+      "automated_technical_score": 100.0,
+      "overall_readiness_index": 97.7,
+      "controls_total": 16,
+      "automated_passed": 15,
+      "human_attestation_pending": 1
+    }
+  }
+}

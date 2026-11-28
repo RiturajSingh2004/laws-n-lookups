@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laws N' Lookups — Global AI Policy Lookup, Comparator &amp; Compliance-by-Design</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">AI Governance</span>
+        <div>
+          <h1>Laws N' Lookups</h1>
+          <p class="subtitle">Global AI Policy Lookup, 6-Country Comparator &amp; Compliance-by-Design Matrix (US · EU · South Korea · China · India · Singapore)</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="syncTimestampBadge" class="sync-pill">Syncing feed...</span>
+        <button id="themeToggleBtn" class="btn-secondary" type="button" aria-label="Toggle color theme">Light / Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Strip -->
+    <section id="kpiStrip" class="kpi-grid" aria-label="Compliance summary metrics"></section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="comparator" role="tab">1. 6-Country Policy Comparator</button>
+      <button class="tab" data-tab="crosswalk" role="tab">2. Code-to-Law Crosswalk (16 Controls)</button>
+      <button class="tab" data-tab="calculator" role="tab">3. High-Water-Mark Readiness Calculator</button>
+      <button class="tab" data-tab="radar" role="tab">4. Weekly Auto-Updated Regulatory Radar</button>
+    </nav>
+
+    <!-- TAB 1: Side-by-Side Policy Comparator -->
+    <section id="tab-comparator" class="tab-panel active">
+      <div class="controls-bar">
+        <div class="filter-group">
+          <label class="group-label">Select Jurisdictions to Compare:</label>
+          <div id="regionPills" class="pill-row"></div>
+        </div>
+        <div class="search-row">
+          <input id="comparatorSearch" type="search" placeholder="Search laws, articles, penalties, watermarking, erasure, agentic, local rep..." />
+          <select id="dimensionSelect" aria-label="Filter regulatory dimension">
+            <option value="ALL">All 12 Regulatory Dimensions</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="countryOverviewCards" class="country-cards-grid"></div>
+      <div class="table-wrap">
+        <table id="comparisonTable" class="matrix-table">
+          <thead id="comparisonHead"></thead>
+          <tbody id="comparisonBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: Control-to-Law Crosswalk -->
+    <section id="tab-crosswalk" class="tab-panel">
+      <div class="controls-bar">
+        <div class="search-row">
+          <input id="controlSearch" type="search" placeholder="Filter by Control ID (e.g. CTL-PRIV-03), Python file, GDPR Art. 17, DPDP, ISO 42001, NIST, OWASP..." />
+          <select id="frameworkFilter" aria-label="Highlight framework">
+            <option value="ALL">Show All Mapped Jurisdictions &amp; Standards</option>
+            <option value="EU">European Union (EU AI Act + GDPR)</option>
+            <option value="US">United States (NIST + CA SB 942 + CO)</option>
+            <option value="IN">India (DPDP Act + CERT-In + IndiaAI)</option>
+            <option value="SG">Singapore (IMDA GenAI/Agentic + PDPA)</option>
+            <option value="KR">South Korea (AI Basic Act + PIPA)</option>
+            <option value="CN">China (CAC Labeling GB 45438 + PIPL)</option>
+            <option value="NIST_AI_RMF">NIST AI RMF 1.0 &amp; AI 600-1</option>
+            <option value="ISO_42001">ISO/IEC 42001:2023</option>
+            <option value="OWASP_AGENTIC">OWASP Agentic Top 10</option>
+          </select>
+        </div>
+      </div>
+      <div id="controlsGrid" class="controls-list"></div>
+    </section>
+
+    <!-- TAB 3: High-Water-Mark Calculator -->
+    <section id="tab-calculator" class="tab-panel">
+      <div class="calc-layout">
+        <div class="card">
+          <h2>Configure Target AI System Deployment</h2>
+          <p class="muted">Select every market where your AI outputs are used or residents' data is processed. Laws N' Lookups resolves the strictest statutory union ("High-Water Mark").</p>
+          <div class="form-field">
+            <label class="group-label">Target Markets:</label>
+            <div id="calcRegionCheckboxes" class="pill-row"></div>
+          </div>
+          <div class="form-field">
+            <label for="calcArchetype" class="group-label">AI System Archetype:</label>
+            <select id="calcArchetype">
+              <option value="agentic_rag">Autonomous / Tool-Using Agentic RAG System</option>
+              <option value="genai_assistant">Public-Facing Generative AI Assistant / Media Generator</option>
+              <option value="high_risk_admt">High-Risk / Consequential Decision ADMT (Hiring, Credit, Healthcare)</option>
+            </select>
+          </div>
+          <div class="form-field checkbox-inline">
+            <input type="checkbox" id="calcHasPII" checked />
+            <label for="calcHasPII">Processes Personal Data / User Prompts Containing PII</label>
+          </div>
+          <div class="btn-row">
+            <button id="downloadYamlBtn" class="btn-primary" type="button">Download `jurisdiction_profile.yaml`</button>
+            <button id="downloadOpaBtn" class="btn-secondary" type="button">Download `opa_input.json`</button>
+          </div>
+        </div>
+
+        <div id="calcResultCard" class="card"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Weekly Auto-Updated Regulatory Radar -->
+    <section id="tab-radar" class="tab-panel">
+      <div class="radar-header card">
+        <div>
+          <h2>Weekly Automated Official Feed Monitor (`GitHub Actions` Free Cron)</h2>
+          <p class="muted">Refreshed automatically every Monday (`0 6 * * 1` UTC) from US Federal Register JSON API, EU AI Office RSS, India PIB/MeitY, Singapore IMDA, South Korea MSIT, and China CAC/OECD.AI feeds with deterministic SHA-256 content diffing.</p>
+        </div>
+        <div id="sourceHealthList" class="source-health-grid"></div>
+      </div>
+      <div class="radar-columns">
+        <div>
+          <h3 class="section-heading">Verified Regulatory Notices &amp; Milestones</h3>
+          <div id="feedItemsList" class="feed-list"></div>
+        </div>
+        <div>
+          <h3 class="section-heading">Automated Sync Changelog</h3>
+          <div id="changelogList" class="feed-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Informational Engineering Disclaimer:</strong> <code>Laws N' Lookups</code> maps regulatory requirements to verifiable software controls (`OSCAL`, `SARIF`, `OCSF`, `OPA Rego`) for AI governance engineering. It does not constitute formal legal counsel. Licensed under Apache 2.0.</p>
+    </div>
+  </footer>
+
+  <script src="data_bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

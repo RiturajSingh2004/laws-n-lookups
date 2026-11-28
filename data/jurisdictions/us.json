@@ -1,0 +1,117 @@
+{
+  "code": "US",
+  "name": "United States",
+  "flag": "US",
+  "legal_philosophy": "Federal voluntary standards (NIST) + sectoral agency enforcement (FTC/FDA/CFPB) + binding state transparency & ADMT statutes.",
+  "enforcement_status": "Sectoral & State",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "NIST (U.S. AI Safety Institute)",
+    "Federal Trade Commission (FTC)",
+    "California Attorney General & Colorado AG"
+  ],
+  "official_sources": [
+    {
+      "title": "NIST AI 600-1 — Artificial Intelligence Risk Management Framework: Generative AI Profile",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    },
+    {
+      "title": "California SB 942 — California AI Transparency Act",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942"
+    },
+    {
+      "title": "U.S. Federal Register — Artificial Intelligence Regulatory Notices",
+      "url": "https://www.federalregister.gov/artificial-intelligence"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2023-01-26", "event": "NIST AI RMF 1.0 published (Govern, Map, Measure, Manage)" },
+    { "date": "2024-07-26", "event": "NIST AI 600-1 Generative AI Profile released" },
+    { "date": "2026-08-02", "event": "California AI Transparency Act (SB 942) operative" },
+    { "date": "2027-01-01", "event": "Colorado SB 26-189 (ADMT consequential decision disclosures) effective" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": false,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 180,
+    "pii_retention_max_days": 180,
+    "incident_report_hours": 72,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": false
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "NIST AI RMF 1.0 & NIST AI 600-1 (federal baseline), FTC Act Sec. 5, California AI Transparency Act (SB 942) & AB 2013, Colorado SB 26-189 (ADMT).",
+      "citation": "NIST AI 100-1; NIST AI 600-1; Cal. Bus. & Prof. Code § 22757; CO SB 26-189",
+      "status": "State/Sectoral",
+      "mapped_controls": ["CTL-GOV-01", "CTL-TRANS-01"]
+    },
+    "legal_force": {
+      "summary": "NIST frameworks are voluntary (often contractually required in procurement); state statutes (CA SB 942, CO SB 26-189, TX TRAIGA) and FTC unfair/deceptive enforcement are legally binding.",
+      "citation": "15 U.S.C. § 45; Cal. SB 942",
+      "status": "State/Sectoral",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "Context-driven under NIST MAP/MEASURE; Colorado SB 26-189 targets Automated Decision-Making Technology (ADMT) influencing consequential decisions across 7 regulated sectors.",
+      "citation": "NIST AI RMF MAP 1–5; CO SB 26-189",
+      "status": "State/Sectoral",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+    },
+    "foundation_genai": {
+      "summary": "NIST AI 600-1 addresses 12 GenAI risks (confabulation, prompt injection, CBRN, data privacy); CA AB 2013 mandates public high-level training data summaries for GenAI.",
+      "citation": "NIST AI 600-1 § 2; Cal. Civ. Code § 3110 (AB 2013)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-DOC-01", "CTL-SEC-01"]
+    },
+    "agentic_ai": {
+      "summary": "NIST AI 600-1 & OWASP Agentic controls emphasize least-privilege tool scoping, action confirmation, and runtime circuit breakers; FTC holds deployers liable for deceptive autonomous actions.",
+      "citation": "NIST AI 600-1 GV-1.3, MG-2.2",
+      "status": "Voluntary Guidance",
+      "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02"]
+    },
+    "privacy_consent_data": {
+      "summary": "State privacy laws (CCPA/CPRA + 19 state statutes) mandate notice, opt-out of sale/profiling, sensitive data limits, and FTC prohibits retroactive TOS changes to train on user data.",
+      "citation": "CCPA Cal. Civ. Code § 1798.100 et seq.; FTC Act § 5",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "CCPA/CPRA requires published retention schedules per data category and consumer right to delete personal information across service providers.",
+      "citation": "Cal. Civ. Code § 1798.105, § 1798.100(a)(3)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "California SB 942 (operative Aug 2, 2026) mandates covered GenAI providers (>1M monthly users) embed latent provenance metadata, offer manifest disclosures, and provide a free detection tool.",
+      "citation": "Cal. SB 942 § 22757.2–22757.3",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "Colorado SB 26-189 requires pre-use ADMT disclosures, adverse-decision explanations, and opportunity to correct inaccurate input data in consequential decisions.",
+      "citation": "CO SB 26-189; NIST AI RMF GOVERN 3.2",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-HUM-01"]
+    },
+    "logging_and_incidents": {
+      "summary": "NIST MANAGE 4.1 recommends continuous post-deployment telemetry & incident tracking; SEC/CIRCIA/state breach rules mandate 72h–4d cybersecurity incident reporting.",
+      "citation": "NIST AI RMF MANAGE 4.1; SEC Item 1.05",
+      "status": "State/Sectoral",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "State AI & privacy laws apply based on serving residents of that state above statutory user/revenue thresholds regardless of company headquarters.",
+      "citation": "Cal. SB 942 § 22757.1; CCPA § 1798.140",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "CA SB 942 carries $5,000/day civil penalties per violation; FTC consent decrees mandate model/algorithm disgorgement and up to $51,744 per statutory rule violation.",
+      "citation": "Cal. SB 942 § 22757.4; 15 U.S.C. § 45(m)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-TRANS-02"]
+    }
+  }
+}

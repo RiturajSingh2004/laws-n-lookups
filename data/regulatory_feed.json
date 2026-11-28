@@ -1,0 +1,311 @@
+{
+  "last_checked_utc": "2026-11-28T19:14:18.294839+00:00",
+  "mode": "offline_seed",
+  "total_items": 18,
+  "source_statuses": [
+    {
+      "source_id": "US_FEDERAL_REGISTER",
+      "jurisdiction": "US",
+      "name": "U.S. Federal Register JSON API (AI Rules & Notices)",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    },
+    {
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "jurisdiction": "EU",
+      "name": "European Commission Digital Strategy / AI Office RSS",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    },
+    {
+      "source_id": "IN_PIB_MEITY",
+      "jurisdiction": "IN",
+      "name": "Press Information Bureau / MeitY Official Releases",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    },
+    {
+      "source_id": "SG_IMDA_PDPC",
+      "jurisdiction": "SG",
+      "name": "Singapore IMDA / AI Verify Official Policy Releases",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    },
+    {
+      "source_id": "KR_MSIT_PIPC",
+      "jurisdiction": "KR",
+      "name": "South Korea MSIT / PIPC AI Basic Act Releases",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    },
+    {
+      "source_id": "CN_CAC_OECD",
+      "jurisdiction": "CN",
+      "name": "China CAC / GB 45438-2025 & OECD.AI Policy Monitor",
+      "checked_utc": "2026-11-28T19:14:18.293730+00:00",
+      "mode": "offline_verified_seed",
+      "healthy": true
+    }
+  ],
+  "items": [
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "Tue, 03 Nov 2026",
+      "title": "Web Summit 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
+      "summary": "<span>Web Summit 2026</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-03T11:13:35+01:00\" title=\"Tuesday, November 3, 2026 - 11:13\">Tue, 11/03/2026 - 11:13</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumbnail-media ecl-u-type-m cnt-content-wrap",
+      "affected_dimensions": [
+        "primary_statutes"
+      ],
+      "entry_id": "REG-EU-D6210FF597EC1A14",
+      "content_sha256": "60186013a6111b3c3cd0a91fb61f95628a17d4b48a9a84acc42e413989d230d0"
+    },
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "Tue, 03 Nov 2026",
+      "title": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
+      "url": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
+      "summary": "<span>Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-03T11:49:00+01:00\" title=\"Tuesday, ",
+      "affected_dimensions": [
+        "primary_statutes"
+      ],
+      "entry_id": "REG-EU-7DEAE867CB6CD55B",
+      "content_sha256": "97cdc082acd606b62422c5daf85cff57c2f59220091a5b6473f8dc99a00d468e"
+    },
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "Thu, 29 Oct 2026",
+      "title": "Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/events/local-digital-twins-citiverse-edic-joins-smart-city-expo-world-congress-2026",
+      "summary": "<span>Local Digital Twins CiTiVERSE EDIC joins Smart City Expo World Congress 2026</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-10-29T09:12:20+01:00\" title=\"Thursday, October 29, 2026 - 09:12\">Thu, 10/29/2026 - 09:12</time>\n</span>\n\n<div>\n ",
+      "affected_dimensions": [
+        "primary_statutes"
+      ],
+      "entry_id": "REG-EU-BF0AEE6E89CE87D3",
+      "content_sha256": "4d07a474a523bda5cda096921bfe94d9ce4e89701579a8088af55799c26f7c74"
+    },
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "Mon, 16 Nov 2026",
+      "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+      "summary": "<span>Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-11-16T13:43:00+01:00\" title=\"Monday, November 16, 2026 - 13:43\">Mon, 11/16/2026 - 13:43</time>\n</span>\n\n<div>\n  <",
+      "affected_dimensions": [
+        "primary_statutes"
+      ],
+      "entry_id": "REG-EU-57907A24FEA3C4A4",
+      "content_sha256": "069f7ae6167bb0ce071e67b0b363ea2391d6749882fa2bd45811bcda72887899"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-30",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
+      "summary": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this reque",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-C9F7ED37D87B2CEA",
+      "content_sha256": "75b95e63929b4b03170b5fa3e3ab666560390d429d26ea249fa5f0ca14dd8141"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-27",
+      "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
+      "summary": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out in",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-17294266BFE9E1A6",
+      "content_sha256": "0b4db9a3c0017bdfdd6f22256d22e6718f01e425ea9234dbe4ae5198ac7d3054"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-25",
+      "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program",
+      "summary": "This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescription Drug Benefit (Part D), and Programs of All- Inclusive Care for the Elderly regulations to implement changes related to marketing and communications, drug coverage, enrollment processes, special needs plans, and other programmatic are",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-1881512C4C535E6C",
+      "content_sha256": "0cfade0fcc62bfc87728ba8bcfc4e9d211a49df3c75f407b5e1cb4521b84ff88"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-23",
+      "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
+      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change",
+      "summary": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-7369BD4CF12DAD60",
+      "content_sha256": "77c85a4ad0a9314b677666ed4fc71563561681cb499b1f413b0d1c2e49feb21f"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-23",
+      "title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+      "summary": "This final rule rescinds the analysis for determining employee or independent contractor status under the Fair Labor Standards Act (FLSA or Act) set forth in the Department of Labor's (Department) regulations and replaces it with an analysis similar to what it published in a final rule promulgated in 2021, with several",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-1DD4D7384760CEAD",
+      "content_sha256": "7bc275cc3035ad34d6a93505907fad25477dba1f99165f4774cfeb5137f138ca"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-20",
+      "title": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Permit the Listing of Binary Options Overlying Key Performance Indicators Reported by Certain Issuers of Stock",
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23649/self-regulatory-organizations-miami-international-securities-exchange-llc-notice-of-filing-and",
+      "summary": "Self-Regulatory Organizations; Miami International Securities Exchange, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Permit the Listing of Binary Options Overlying Key Performance Indicators Reported by Certain Issuers of Stock",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-A1AA1DD929A0226A",
+      "content_sha256": "99bec920522d9847872a6689bf5c17fc45e73fdaf3d63b63a1330fe55828df48"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-20",
+      "title": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23650/self-regulatory-organizations-memx-llc-notice-of-filing-and-immediate-effectiveness-of-a-proposed",
+      "summary": "Self-Regulatory Organizations; MEMX LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Rules To Permit the Listing of Binary Options Overlying Key Performance Indicators",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-302E77E2FAC02D0A",
+      "content_sha256": "5821ac220449993407a625528beba9e3ac475191d5eaa650d32698c35bc5050a"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-11-19",
+      "title": "Executive Compensation Disclosure Reform",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
+      "summary": "The Securities and Exchange Commission (\"Commission\") is proposing amendments to its executive and director compensation disclosure rules to make the requirements more principles-based and to reduce compliance burdens for registrants, while maintaining the disclosure of material information to investors. The proposed a",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-4CAB97C283069500",
+      "content_sha256": "3648a6e8dd83138dd4eda36f1e76b52e19b0bde5f043bea13497d7be04cca051"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-08-02",
+      "title": "California AI Transparency Act (SB 942) Operative & Colorado SB 26-189 ADMT Enacted",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB942",
+      "summary": "Covered GenAI providers must embed latent provenance metadata and provide a free public AI detection tool; Colorado SB 26-189 sets Jan 1, 2027 ADMT disclosure rules.",
+      "affected_dimensions": [
+        "transparency_watermarking",
+        "risk_classification",
+        "human_oversight"
+      ],
+      "entry_id": "REG-US-F294E799EC20F47C",
+      "content_sha256": "3713ea8642dc9ecf48b1c7ce25a31e47ad5aa94f2555378497adbca7caedb387"
+    },
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "2026-08-02",
+      "title": "EU AI Act Article 50 Transparency Obligations & GPAI Enforcement Milestone Active",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "summary": "Article 50 synthetic content transparency/marking obligations and EU AI Office GPAI enforcement powers active alongside AI Omnibus Annex III high-risk timeline adjustment (Dec 2027).",
+      "affected_dimensions": [
+        "transparency_watermarking",
+        "foundation_genai",
+        "penalties_and_deadlines"
+      ],
+      "entry_id": "REG-EU-CDC41B4A2CE5D2BD",
+      "content_sha256": "bb65afca159b1f5d1b87bda16dd73db98fb87d211ce622b0b3a22ce067d1a8a6"
+    },
+    {
+      "jurisdiction": "SG",
+      "source_id": "SG_IMDA_PDPC",
+      "published_date": "2026-01-22",
+      "title": "IMDA Releases Model AI Governance Framework for Agentic AI",
+      "url": "https://aiverifyfoundation.sg",
+      "summary": "Establishes four governance pillars for tool-using autonomous agents: upfront risk bounding, human checkpoints, cascading-error technical controls, and user empowerment.",
+      "affected_dimensions": [
+        "agentic_ai",
+        "human_oversight",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-SG-3157155C5BBFC85A",
+      "content_sha256": "62c41274ac84cdf9fb16d322baa464bcc55dbc6bada3c67ff1bb12b5925b5d54"
+    },
+    {
+      "jurisdiction": "KR",
+      "source_id": "KR_MSIT_PIPC",
+      "published_date": "2026-01-22",
+      "title": "South Korea AI Basic Act Enters into Force Nationwide",
+      "url": "https://www.msit.go.kr/eng/index.do",
+      "summary": "Mandates prior generative AI notice, synthetic output labeling, High-Impact AI safety governance, and Domestic Representative appointment for qualifying foreign providers.",
+      "affected_dimensions": [
+        "primary_statutes",
+        "transparency_watermarking",
+        "extraterritorial_scope"
+      ],
+      "entry_id": "REG-KR-A6FD087B52B9702A",
+      "content_sha256": "cf049db9ce870da62d39f8cd273f3b79f439421c0e3dcbffac089a52eb3cc4f2"
+    },
+    {
+      "jurisdiction": "IN",
+      "source_id": "IN_PIB_MEITY",
+      "published_date": "2026-01-15",
+      "title": "India DPDP Rules Staggered Enforcement & IndiaAI Governance Guidelines Active",
+      "url": "https://www.meity.gov.in/data-protection-framework",
+      "summary": "Operationalizes verifiable Consent Manager workflows, immediate erasure upon consent withdrawal, SDF algorithmic risk assessments, and INR 250 Cr security safeguard penalties.",
+      "affected_dimensions": [
+        "privacy_consent_data",
+        "retention_and_erasure",
+        "penalties_and_deadlines"
+      ],
+      "entry_id": "REG-IN-98B9A5A4A25872D1",
+      "content_sha256": "8074cd25dd17fdc1fdcd4c82f0de492f132f2d995f29cccfab97c1f8b7a456d0"
+    },
+    {
+      "jurisdiction": "CN",
+      "source_id": "CN_CAC_OECD",
+      "published_date": "2026-01-01",
+      "title": "China GB 45438-2025 Dual AIGC Labeling & Amended Cybersecurity Law AI Provisions in Force",
+      "url": "https://oecd.ai/en/dashboards/countries/China",
+      "summary": "Enforces mandatory explicit visible labels + implicit `AIGC` metadata envelopes on synthetic content alongside strengthened AI safety monitoring.",
+      "affected_dimensions": [
+        "transparency_watermarking",
+        "logging_and_incidents",
+        "foundation_genai"
+      ],
+      "entry_id": "REG-CN-A26098946DAF63FE",
+      "content_sha256": "5288de43a9396bd9138854fa6bdb26cb6b48cefd881da416982ef6f00f621227"
+    }
+  ]
+}

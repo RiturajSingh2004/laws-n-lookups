@@ -1,0 +1,118 @@
+{
+  "code": "EU",
+  "name": "European Union",
+  "flag": "EU",
+  "legal_philosophy": "Horizontal product-safety & fundamental-rights risk pyramid paired with strict GDPR data protection.",
+  "enforcement_status": "In Force",
+  "last_verified_date": "2026-11-28",
+  "primary_regulators": [
+    "European AI Office (DG CNECT)",
+    "European Artificial Intelligence Board",
+    "EDPB & National Data Protection Authorities"
+  ],
+  "official_sources": [
+    {
+      "title": "Regulation (EU) 2024/1689 — Artificial Intelligence Act (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "title": "European Commission — European AI Office & GPAI Code of Practice",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
+    },
+    {
+      "title": "Regulation (EU) 2016/679 — General Data Protection Regulation (GDPR)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    }
+  ],
+  "key_milestones": [
+    { "date": "2025-02-02", "event": "Art. 5 prohibited AI practices & Art. 4 AI literacy active" },
+    { "date": "2025-08-02", "event": "GPAI model obligations (Art. 51–56) & governance active" },
+    { "date": "2026-08-02", "event": "Art. 50 AI transparency rules & EU AI Office GPAI enforcement active" },
+    { "date": "2027-12-02", "event": "Annex III standalone high-risk AI compliance (adjusted via 2026 AI Omnibus)" },
+    { "date": "2028-08-02", "event": "Annex I regulated product-embedded high-risk AI compliance" }
+  ],
+  "runtime_defaults": {
+    "require_explicit_consent": true,
+    "require_ai_disclosure": true,
+    "require_latent_provenance": true,
+    "audit_retention_days": 180,
+    "pii_retention_max_days": 90,
+    "incident_report_hours": 72,
+    "require_human_oversight_high_risk": true,
+    "require_local_representative": true
+  },
+  "dimensions": {
+    "primary_statutes": {
+      "summary": "EU AI Act (Reg. 2024/1689 + 2026 AI Omnibus schedule adjustments) and GDPR (Reg. 2016/679).",
+      "citation": "Reg. (EU) 2024/1689; Reg. (EU) 2016/679",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-01"]
+    },
+    "legal_force": {
+      "summary": "Directly binding EU Regulation across all 27 Member States with market-surveillance recalls and administrative fines.",
+      "citation": "EU AI Act Art. 2, Art. 99–101",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01"]
+    },
+    "risk_classification": {
+      "summary": "4-tier pyramid: Unacceptable/Prohibited (Art. 5), High-Risk (Art. 6, Annex I & III), Limited/Transparency Risk (Art. 50), Minimal Risk, plus GPAI Systemic Risk (>10^25 FLOPs, Art. 51).",
+      "citation": "EU AI Act Art. 5, 6, 50, 51",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+    },
+    "foundation_genai": {
+      "summary": "GPAI providers must maintain technical documentation, copyright opt-out compliance, and training data summaries; systemic-risk GPAI requires adversarial red-teaming and incident tracking.",
+      "citation": "EU AI Act Art. 53, Art. 55, Annex XI–XII",
+      "status": "In Force",
+      "mapped_controls": ["CTL-DOC-01", "CTL-SEC-01"]
+    },
+    "agentic_ai": {
+      "summary": "Autonomous tool-executing systems in Annex III domains trigger Art. 9 risk controls, Art. 14 human oversight/stop buttons, and Art. 15 accuracy/cybersecurity resilience.",
+      "citation": "EU AI Act Art. 9, 14, 15",
+      "status": "Phasing In",
+      "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02", "CTL-HUM-01"]
+    },
+    "privacy_consent_data": {
+      "summary": "Lawful basis required under GDPR Art. 6 (explicit consent or legitimate interest balancing), data minimization (Art. 5), and bias/quality governance on datasets (AI Act Art. 10).",
+      "citation": "GDPR Art. 5, 6, 9; EU AI Act Art. 10",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-01", "CTL-PRIV-02"]
+    },
+    "retention_and_erasure": {
+      "summary": "GDPR Art. 17 grants Data Subjects the Right to Erasure, while EU AI Act Art. 19 mandates minimum 6-month high-risk system log retention—reconciled via per-subject crypto-shredding.",
+      "citation": "GDPR Art. 17; EU AI Act Art. 12, Art. 19(1)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-PRIV-03", "CTL-RET-01"]
+    },
+    "transparency_watermarking": {
+      "summary": "Deployers/providers must inform humans interacting with AI and embed machine-readable, detectable provenance markers on synthetic audio, image, video, and public-interest text.",
+      "citation": "EU AI Act Art. 50(1)–(4)",
+      "status": "In Force",
+      "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02"]
+    },
+    "human_oversight": {
+      "summary": "High-risk AI must support effective human-in-the-loop review, override against automation bias, and an immediate operational stop/interrupt button; GDPR Art. 22 restricts solely automated decisions.",
+      "citation": "EU AI Act Art. 14; GDPR Art. 22",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-01", "CTL-AGT-02"]
+    },
+    "logging_and_incidents": {
+      "summary": "Automatic tamper-evident event logging throughout lifecycle (Art. 12); serious incidents reported within 2–15 days (AI Act Art. 73) and personal data breaches within 72 hours (GDPR Art. 33).",
+      "citation": "EU AI Act Art. 12, 73; GDPR Art. 33",
+      "status": "In Force",
+      "mapped_controls": ["CTL-LOG-01", "CTL-LOG-02"]
+    },
+    "extraterritorial_scope": {
+      "summary": "Applies whenever AI output is used in the EU regardless of provider location; non-EU high-risk/GPAI providers must appoint an EU Authorized Representative.",
+      "citation": "EU AI Act Art. 2(1), Art. 22, Art. 54",
+      "status": "In Force",
+      "mapped_controls": ["CTL-HUM-02"]
+    },
+    "penalties_and_deadlines": {
+      "summary": "Up to EUR 35M or 7% global annual turnover (prohibited AI), EUR 15M or 3% (high-risk/GPAI obligations), EUR 7.5M or 1% (misinformation).",
+      "citation": "EU AI Act Art. 99, Art. 101",
+      "status": "In Force",
+      "mapped_controls": ["CTL-GOV-01", "CTL-DOC-01"]
+    }
+  }
+}

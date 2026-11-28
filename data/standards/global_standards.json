@@ -1,0 +1,83 @@
+{
+  "standards": [
+    {
+      "id": "NIST_AI_RMF",
+      "name": "NIST AI RMF 1.0 & NIST AI 600-1 (GenAI Profile)",
+      "issuer": "U.S. National Institute of Standards and Technology",
+      "url": "https://airc.nist.gov",
+      "functions": [
+        {
+          "code": "GOVERN",
+          "summary": "Accountability policies, risk tolerances, roles, waivers, and supply-chain oversight.",
+          "mapped_controls": ["CTL-GOV-01", "CTL-DOC-01", "CTL-HUM-02"]
+        },
+        {
+          "code": "MAP",
+          "summary": "System context, intended/prohibited uses, jurisdiction scoping, and FRIA/DPIA impact identification.",
+          "mapped_controls": ["CTL-DOC-01", "CTL-DOC-02", "CTL-PRIV-01"]
+        },
+        {
+          "code": "MEASURE",
+          "summary": "Red-team ASR tracking, PII/consent validation, provenance verification, and continuous audit telemetry.",
+          "mapped_controls": ["CTL-SEC-01", "CTL-LOG-01", "CTL-TRANS-02"]
+        },
+        {
+          "code": "MANAGE",
+          "summary": "Runtime policy enforcement, kill-switches, DSAR crypto-shredding, retention purges, and incident reporting.",
+          "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02", "CTL-PRIV-03", "CTL-RET-01", "CTL-LOG-02"]
+        }
+      ]
+    },
+    {
+      "id": "ISO_42001",
+      "name": "ISO/IEC 42001:2023 — AI Management System (AIMS)",
+      "issuer": "ISO / IEC JTC 1/SC 42",
+      "url": "https://www.iso.org/standard/81230.html",
+      "functions": [
+        {
+          "code": "Clause 6 & Annex A.5",
+          "summary": "AI Risk Assessment & AI System Impact Assessment (AIIA) across individuals and society.",
+          "mapped_controls": ["CTL-GOV-01", "CTL-DOC-02"]
+        },
+        {
+          "code": "Annex A.6 & A.7",
+          "summary": "AI lifecycle documentation, system cards, data provenance, consent, and retention quality.",
+          "mapped_controls": ["CTL-DOC-01", "CTL-PRIV-01", "CTL-PRIV-02", "CTL-RET-01"]
+        },
+        {
+          "code": "Annex A.8 & A.9",
+          "summary": "User transparency/synthetic labeling, human oversight, responsible use, and event logging.",
+          "mapped_controls": ["CTL-TRANS-01", "CTL-TRANS-02", "CTL-HUM-01", "CTL-LOG-01"]
+        },
+        {
+          "code": "Clause 9 & 10",
+          "summary": "Internal audit evidence automation, nonconformity waivers, and continual improvement.",
+          "mapped_controls": ["CTL-SEC-01", "CTL-LOG-02"]
+        }
+      ]
+    },
+    {
+      "id": "OWASP_AGENTIC",
+      "name": "OWASP Top 10 for Agentic & LLM Applications",
+      "issuer": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org",
+      "functions": [
+        {
+          "code": "ASI01 / LLM01",
+          "summary": "Agent Goal Hijacking & Prompt Injection containment via policy gate & input guardrails.",
+          "mapped_controls": ["CTL-SEC-01", "CTL-AGT-01"]
+        },
+        {
+          "code": "ASI02 / ASI03 / LLM06",
+          "summary": "Tool Misuse, Identity Privilege Abuse & Excessive Agency via signed agent_id + human checkpoints.",
+          "mapped_controls": ["CTL-AGT-01", "CTL-AGT-02", "CTL-HUM-01"]
+        },
+        {
+          "code": "ASI08 / ASI10",
+          "summary": "Cascading Failures, Rogue Agents & Repudiation via runtime kill-switch & Merkle Flight Recorder.",
+          "mapped_controls": ["CTL-AGT-02", "CTL-LOG-01", "CTL-LOG-02"]
+        }
+      ]
+    }
+  ]
+}
