@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-28T20:01:13.418307+00:00",
+  "last_checked_utc": "2026-11-30T18:46:10.408754+00:00",
   "mode": "offline_seed",
   "total_items": 18,
   "source_statuses": [
@@ -7,7 +7,7 @@
       "source_id": "US_FEDERAL_REGISTER",
       "jurisdiction": "US",
       "name": "U.S. Federal Register JSON API (AI Rules & Notices)",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -15,7 +15,7 @@
       "source_id": "EU_AI_OFFICE_NEWS",
       "jurisdiction": "EU",
       "name": "European Commission Digital Strategy / AI Office RSS",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -23,7 +23,7 @@
       "source_id": "IN_PIB_MEITY",
       "jurisdiction": "IN",
       "name": "Press Information Bureau / MeitY Official Releases",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -31,7 +31,7 @@
       "source_id": "SG_IMDA_PDPC",
       "jurisdiction": "SG",
       "name": "Singapore IMDA / AI Verify Official Policy Releases",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -39,7 +39,7 @@
       "source_id": "KR_MSIT_PIPC",
       "jurisdiction": "KR",
       "name": "South Korea MSIT / PIPC AI Basic Act Releases",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -47,7 +47,7 @@
       "source_id": "CN_CAC_OECD",
       "jurisdiction": "CN",
       "name": "China CAC / GB 45438-2025 & OECD.AI Policy Monitor",
-      "checked_utc": "2026-11-28T20:01:13.418307+00:00",
+      "checked_utc": "2026-11-30T18:46:10.408717+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     }
