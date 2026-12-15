@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-07T18:51:05.354767+00:00",
+  "last_checked_utc": "2026-12-15T01:02:52.076553+00:00",
   "mode": "offline_seed",
-  "total_items": 23,
+  "total_items": 31,
   "source_statuses": [
     {
       "source_id": "US_FEDERAL_REGISTER",
       "jurisdiction": "US",
       "name": "U.S. Federal Register JSON API (AI Rules & Notices)",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -15,7 +15,7 @@
       "source_id": "EU_AI_OFFICE_NEWS",
       "jurisdiction": "EU",
       "name": "European Commission Digital Strategy / AI Office RSS",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -23,7 +23,7 @@
       "source_id": "IN_PIB_MEITY",
       "jurisdiction": "IN",
       "name": "Press Information Bureau / MeitY Official Releases",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -31,7 +31,7 @@
       "source_id": "SG_IMDA_PDPC",
       "jurisdiction": "SG",
       "name": "Singapore IMDA / AI Verify Official Policy Releases",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -39,7 +39,7 @@
       "source_id": "KR_MSIT_PIPC",
       "jurisdiction": "KR",
       "name": "South Korea MSIT / PIPC AI Basic Act Releases",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     },
@@ -47,7 +47,7 @@
       "source_id": "CN_CAC_OECD",
       "jurisdiction": "CN",
       "name": "China CAC / GB 45438-2025 & OECD.AI Policy Monitor",
-      "checked_utc": "2026-12-07T18:51:05.354717+00:00",
+      "checked_utc": "2026-12-15T01:02:52.076511+00:00",
       "mode": "offline_verified_seed",
       "healthy": true
     }
@@ -78,6 +78,19 @@
       ],
       "entry_id": "REG-EU-01154EAB2CBE6DD0",
       "content_sha256": "54de522419e38073f0f1baad62fdc30ae6cdedf93620a1301b10b0e86751e79d"
+    },
+    {
+      "jurisdiction": "EU",
+      "source_id": "EU_AI_OFFICE_NEWS",
+      "published_date": "Tue, 08 Dec 2026",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "summary": "<span>Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act</span>\n<span><span>baertal</span></span>\n<span><time datetime=\"2026-12-08T09:16:28+01:00\" title=\"Tuesday, December 8, 2026 - 09:16\">Tue, 12/08/2026 - 09:16</time>\n</span>\n\n<div>\n  <d",
+      "affected_dimensions": [
+        "primary_statutes"
+      ],
+      "entry_id": "REG-EU-93884E448CE4AB18",
+      "content_sha256": "3d6659dadd8257f8e47315fc122d2ab42c727a6faec06a57bb9ebf24baa24922"
     },
     {
       "jurisdiction": "EU",
@@ -130,6 +143,104 @@
       ],
       "entry_id": "REG-EU-57907A24FEA3C4A4",
       "content_sha256": "069f7ae6167bb0ce071e67b0b363ea2391d6749882fa2bd45811bcda72887899"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-14",
+      "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at Duane Arnold Energy Center (DAEC). Specifically, th",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-DCC2C93D8EAF5815",
+      "content_sha256": "9fa7dd46c140ff763e1eb6bde28d1ea324ffeef3a5b792787679310ec6029a80"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-14",
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "summary": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-164A8ED1033A9856",
+      "content_sha256": "fa455379704037794e7fa6cd5a2d70b3999bc5a9d22c721c466eef824d176c3f"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-11",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; r",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-D0DF997D3C27CA3D",
+      "content_sha256": "79dcf98a9649e84e23d6a305d75fd74e6eeefa01ccbd45a24772eed773caa55a"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-11",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill wi",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-96666BAEFE3C9BAC",
+      "content_sha256": "9f1c83ae658b5bb9b298c81447fb22fce24fde54211bc3bfc6b412e1621e0361"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-09",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-6A4B2277120C3B5E",
+      "content_sha256": "10dffa7ac46490f9a15f46bdca685ee526e846d86abf682048ffc5e2d103e4e3"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-09",
+      "title": "Uniform Financial Institutions Rating System",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+      "summary": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing comp",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-21ECFDF195E0D06C",
+      "content_sha256": "7222325993cc4bf9d9d6cd543008c8cbc843af60d3ccf07c11ce44528518a96f"
+    },
+    {
+      "jurisdiction": "US",
+      "source_id": "US_FEDERAL_REGISTER",
+      "published_date": "2026-12-09",
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Cert",
+      "affected_dimensions": [
+        "primary_statutes",
+        "logging_and_incidents"
+      ],
+      "entry_id": "REG-US-122006203BF84807",
+      "content_sha256": "184f5e2e18999d3d74f898728eda6647e7fcda343b6e1df1e8d2dbf21a698597"
     },
     {
       "jurisdiction": "US",

@@ -1,6 +1,31 @@
 {
-  "updated_utc": "2026-12-07T18:51:05.354767+00:00",
+  "updated_utc": "2026-12-15T01:02:52.076553+00:00",
   "runs": [
+    {
+      "run_utc": "2026-12-15T01:02:50.987269+00:00",
+      "mode": "live",
+      "new_items_count": 8,
+      "new_entry_ids": [
+        "REG-US-164A8ED1033A9856",
+        "REG-US-DCC2C93D8EAF5815",
+        "REG-US-96666BAEFE3C9BAC",
+        "REG-US-D0DF997D3C27CA3D",
+        "REG-US-6A4B2277120C3B5E",
+        "REG-US-21ECFDF195E0D06C",
+        "REG-US-122006203BF84807",
+        "REG-EU-93884E448CE4AB18"
+      ],
+      "new_titles": [
+        "[US] Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+        "[US] NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+        "[US] Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+        "[US] Reducing Federal Burden for Head Start Programs",
+        "[US] Prediction Markets; Public Interest Determinations",
+        "[US] Uniform Financial Institutions Rating System",
+        "[US] Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+        "[EU] Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act"
+      ]
+    },
     {
       "run_utc": "2026-12-07T18:51:03.750021+00:00",
       "mode": "live",
