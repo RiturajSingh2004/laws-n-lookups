@@ -1,6 +1,25 @@
 {
-  "updated_utc": "2026-12-15T01:02:52.076553+00:00",
+  "updated_utc": "2026-12-21T14:39:27.177836+00:00",
   "runs": [
+    {
+      "run_utc": "2026-12-21T14:39:25.701999+00:00",
+      "mode": "live",
+      "new_items_count": 5,
+      "new_entry_ids": [
+        "REG-US-BE2103EF39ECA547",
+        "REG-US-FE78F49486F07438",
+        "REG-US-4093E7D0D58279D1",
+        "REG-US-51ACF1EE6169657D",
+        "REG-US-E6E216B6CD9C2066"
+      ],
+      "new_titles": [
+        "[US] Notice Announcing Upward Bound Program Competition",
+        "[US] Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+        "[US] Forensic Practices in Deepfake Detection",
+        "[US] Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+        "[US] Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)"
+      ]
+    },
     {
       "run_utc": "2026-12-15T01:02:50.987269+00:00",
       "mode": "live",
